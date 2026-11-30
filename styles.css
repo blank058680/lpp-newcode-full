@@ -221,8 +221,9 @@ section[style*="--bg-2"] {
 .header-cta .btn-outline::before { display: none; }
 .header-cta .btn-outline:hover { background: color-mix(in srgb, currentColor 12%, transparent); }
 
+.nav .nav-extra { display: none; }
 .menu-toggle {
-  display: none; grid-area: cta; justify-self: end;
+  display: none; grid-area: toggle; justify-self: end;
   width: 42px; height: 42px; border-radius: 50%; border: 0; background: transparent;
   place-items: center; color: inherit; transition: background .2s;
 }
@@ -877,10 +878,13 @@ button.lp-chip { cursor: pointer; }
   .lp-tabs { margin-bottom: 16px; }
 }
 @media (max-width: 1080px) {
-  .site-header .header-inner { grid-template-columns: auto 1fr auto; grid-template-areas: "logo . cta"; padding-left: 18px; }
+  .site-header .header-inner { grid-template-columns: auto 1fr auto auto; grid-template-areas: "logo . cta toggle"; gap: 4px; padding-left: 18px; }
   .logo { justify-self: start; }
-  .nav, .header-cta { display: none; }
-  .menu-toggle { display: grid; }
+  .nav { display: none; }
+  .header-cta { gap: 4px; }
+  .menu-toggle { display: grid; grid-area: toggle; }
+  .nav.open .nav-extra { display: flex; justify-content: center; margin-top: 6px; background: var(--accent); color: #fff; font-weight: 500; }
+  .nav.open .nav-extra:hover { background: var(--accent-2); }
   .nav.open {
     display: grid; gap: 2px; position: absolute; top: 70px; left: 0; right: 0;
     padding: 10px; border-radius: 24px; background: var(--card); color: var(--ink);

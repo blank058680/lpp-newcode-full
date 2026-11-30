@@ -34,6 +34,15 @@
     return words;
   }
 
+  /* ---------- mobile menu: add the consultation button (hidden in the bar on phones) ---------- */
+  var navEl = $("#primaryNav"), ctaLink = $(".header-cta .btn-primary");
+  if (navEl && ctaLink && !$(".nav-extra", navEl)) {
+    var extra = document.createElement("a");
+    extra.className = "nav-extra"; extra.href = ctaLink.getAttribute("href");
+    extra.textContent = ctaLink.textContent.replace(/\s*→\s*$/, "").trim() + " →";
+    navEl.appendChild(extra);
+  }
+
   /* ---------- header: transparent pill over the hero, frosted after ---------- */
   var header = $(".site-header");
   var heroBand = $(".lp-hero") || $(".hero-band");
