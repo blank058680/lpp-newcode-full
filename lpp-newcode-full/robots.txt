@@ -1,0 +1,7 @@
+User-agent: *
+Allow: /
+Disallow: /client-login.html
+Disallow: /client-portal.html
+Disallow: /client-set-password.html
+
+Sitemap: https://levelplainpro.com/sitemap.xml
