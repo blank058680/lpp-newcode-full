@@ -284,7 +284,7 @@
       { t: "How do I recover my stolen cryptocurrency?", k: "Guide · 8 min", h: "blog-recover-stolen-cryptocurrency.html", i: "case-crypto.jpg", f: "crypto guide", w: "stolen crypto bitcoin wallet exchange recover hacked" },
       { t: "How fake brokerage apps drain accounts in 4 days", k: "Guide · 5 min", h: "blog-fake-brokerage.html", i: "case-broker.jpg", f: "investment crypto guide", w: "trading app withdraw withdrawal fee tax clearance broker platform usdt" },
       { t: "How I recovered $40,000 USDT from an investment scammer", k: "Case story · 8 min", h: "blog-recovered-40000-usdt.html", i: "case-crypto.jpg", f: "crypto investment guide", w: "usdt tether investment scammer recovered" },
-      { t: "Wire-transfer recall — the first 24 hours decide", k: "Explainer · 6 min", h: "blog-wire-recall.html", i: "widget.jpg", f: "wire guide", w: "wire recall swift 24 hours bank freeze" },
+      { t: "Wire-transfer recall: the first 24 hours decide", k: "Explainer · 6 min", h: "blog-wire-recall.html", i: "widget.jpg", f: "wire guide", w: "wire recall swift 24 hours bank freeze" },
       { t: "Are you still secretly contacting your scammer?", k: "Personal story · 9 min", h: "blog-secretly-contacting-scammer.html", i: "case-app.jpg", f: "guide", w: "romance scammer contact messages relationship" },
       { t: "USDT scam alerts: what changed in Q1", k: "Alert · 4 min", h: "blog-usdt-alerts.html", i: "svc-wire.jpg", f: "crypto guide", w: "usdt tether alert scam tron" },
       { t: "Navigating your finances in this world of dark technology", k: "Guide · 7 min", h: "blog-dark-technology-finances.html", i: "hero.jpg", f: "guide", w: "deepfake ai phishing technology finances" }
@@ -302,7 +302,7 @@
       });
       out.innerHTML = "";
       if (!hits.length) {
-        out.innerHTML = '<div class="lp-empty"><span>No exact match — <a href="contact.html" style="color:var(--accent);text-decoration:underline">tell us what happened</a> and we\'ll point you the right way.</span></div>';
+        out.innerHTML = '<div class="lp-empty"><span>No exact match. <a href="contact.html" style="color:var(--accent);text-decoration:underline">tell us what happened</a> and we\'ll point you the right way.</span></div>';
         return;
       }
       hits.forEach(function (d, k) {
@@ -522,11 +522,11 @@
       tag: "Wire Fraud",
       amount: "$2.4M",
       sub: "Recovered · 9 weeks",
-      title: "SME wire fraud — closing redirect",
+      title: "SME wire fraud: closing redirect",
       body: [
-        "Two days before a $2.6M commercial property closing, the client's finance team received an email — apparently from the escrow agent — asking that wiring instructions be updated. The sending domain was one character off from the real one. The transfer went out that afternoon.",
+        "Two days before a $2.6M commercial property closing, the client's finance team received an email, apparently from the escrow agent, asking that wiring instructions be updated. The sending domain was one character off from the real one. The transfer went out that afternoon.",
         "The client called our after-hours line within four hours of the wire settling. We opened the case immediately, filed a same-day SWIFT recall request through the sending bank, and contacted the receiving bank's fraud desk directly to request an administrative freeze before any funds could move further.",
-        "The receiving account belonged to a shell entity that had already begun moving money to two downstream accounts. Because the freeze request landed inside the receiving bank's same-business-day window, 92% of the funds — $2.4M — were frozen before they could be dispersed any further."
+        "The receiving account belonged to a shell entity that had already begun moving money to two downstream accounts. Because the freeze request landed inside the receiving bank's same-business-day window, 92% of the funds ($2.4M) were frozen before they could be dispersed any further."
       ],
       highlights: [
         "SWIFT recall filed same day, before end of business",
@@ -538,7 +538,7 @@
       tag: "Crypto Fraud",
       amount: "$840K",
       sub: "Recovered · 14 weeks",
-      title: "Crypto pig-butchering — multi-jurisdiction",
+      title: "Crypto pig-butchering across two jurisdictions",
       body: [
         "The client was cultivated over four months through a messaging-app relationship that steadily steered them toward a fraudulent trading platform. Deposits were made in USDT across a dozen transactions before withdrawal requests were denied and the platform went dark.",
         "Our blockchain analysts traced the funds on-chain as they moved through three intermediary wallets and settled on two regulated exchanges in separate jurisdictions. We filed law-enforcement referrals in both jurisdictions alongside direct compliance requests to each exchange.",
@@ -554,7 +554,7 @@
       tag: "Embezzlement",
       amount: "$5.1M",
       sub: "Recovered · 11 months",
-      title: "Internal embezzlement — manufacturing client",
+      title: "Internal embezzlement at a manufacturer",
       body: [
         "A mid-sized manufacturer noticed margins slipping for two consecutive years without an obvious cause. A routine audit flagged a vendor whose invoices didn't match any physical deliveries. That vendor didn't exist.",
         "Our forensic accounting team rebuilt four years of accounts-payable history and identified a phantom-vendor scheme run by a senior finance employee, using shell invoices routed through an account they controlled indirectly through a relative.",
@@ -570,7 +570,7 @@
       tag: "Investment Fraud",
       amount: "$1.7M",
       sub: "Recovered · 6 months",
-      title: "Investment Ponzi — class action joined",
+      title: "Investment Ponzi: class action joined",
       body: [
         "The client had invested across three years in a private fund promising steady above-market returns. When redemption requests stopped being honored, it became clear that new investor deposits were being used to pay out earlier ones.",
         "Rather than pursue an isolated claim, we identified and joined a coordinated group of 47 other victims, which strengthened the collective claim against the fund's remaining assets and gave the group priority standing once an estate administrator was appointed.",
@@ -604,7 +604,7 @@
       sub: "Recovered · 18 months",
       title: "Cross-border judgment enforcement",
       body: [
-        "The client held a US court judgment worth $3.9M against a former business partner, but two years on it remained unenforced — the debtor had moved money and residency offshore and stopped responding entirely.",
+        "The client held a US court judgment worth $3.9M against a former business partner, but two years on it remained unenforced. The debtor had moved money and residency offshore and stopped responding entirely.",
         "Our asset-tracing team followed the money through a chain of holding entities into the UAE and the British Virgin Islands, identifying real property, a brokerage account, and an operating business interest tied to the debtor.",
         "We secured Mareva-style freezing orders in both jurisdictions to prevent further dissipation, then pursued local enforcement proceedings to recognize the US judgment. The combined action recovered $3.2M across the traced assets."
       ],
@@ -618,11 +618,11 @@
       tag: "Platform Fraud",
       amount: "$680K",
       sub: "Recovered · 10 weeks",
-      title: "Fake brokerage app — withdrawal extortion",
+      title: "Fake brokerage app: withdrawal extortion",
       body: [
         "The client was directed to a professional-looking trading app that showed steadily growing paper profits. When they attempted to withdraw, the platform demanded an escalating series of 'tax' and 'clearance' fees before any funds would be released.",
         "We identified the app as a known fraud pattern and traced the deposit flow to an operating entity based in Southeast Asia, along with the exchange accounts used to cash out victim deposits.",
-        "A civil claim was filed against the identified entity while we engaged directly with the exchanges holding remaining balances. The combined pressure returned $680K of the client's $765K principal — an 89% recovery."
+        "A civil claim was filed against the identified entity while we engaged directly with the exchanges holding remaining balances. The combined pressure returned $680K of the client's $765K principal, an 89% recovery."
       ],
       highlights: [
         "Fraud pattern identified and operator entity traced",
