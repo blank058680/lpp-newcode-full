@@ -968,3 +968,18 @@ button.lp-chip { cursor: pointer; }
 .rotator-word.out { transform: translateY(-40%); opacity: 0; filter: blur(6px); }
 .rotator-word.in { transform: translateY(40%); opacity: 0; filter: blur(6px); transition: none; }
 .sr-only { position: absolute; width: 1px; height: 1px; padding: 0; margin: -1px; overflow: hidden; clip: rect(0 0 0 0); white-space: nowrap; border: 0; }
+
+/* ---- iPhone Safari fixes ----
+   1. Safari ignores overflow clipping on <body>, so wide decorative pieces
+      (coverflow side cards, marquee rows, scaled hero photo) let the page pan
+      sideways. Contain them inside the sections themselves.
+   2. Safari zooms the page when a text field under 16px gets focus. */
+.lp-hero, #results, .lp-feats { overflow: hidden; overflow: clip; }
+@media (max-width: 960px) {
+  /* the scroll-pinned walkthrough is off at this width, so clipping <main> is safe */
+  main { overflow-x: hidden; }
+}
+@media (max-width: 1080px) {
+  .lp-search input, .newsletter input,
+  .field input, .field select, .field textarea { font-size: 16px; }
+}
