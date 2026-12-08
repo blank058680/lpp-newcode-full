@@ -275,19 +275,19 @@
   var findInput = $("[data-find]");
   if (findInput) (function () {
     var DATA = [
-      { t: "Crypto & digital asset recovery", k: "Service", h: "services-crypto.html", i: "svc-crypto.jpg", f: "crypto", w: "bitcoin btc ethereum eth usdt usdc stablecoin wallet exchange stolen theft hack seed coin token" },
-      { t: "Investment fraud recovery", k: "Service", h: "services-investment.html", i: "svc-investment.jpg", f: "investment", w: "ponzi advance fee romance signal group trading platform broker returns fund pig butchering" },
-      { t: "Wire transfer fraud help", k: "Service", h: "services-wire.html", i: "svc-wire.jpg", f: "wire", w: "wire swift bank transfer recall escrow closing email invoice redirect business email compromise ach zelle" },
-      { t: "Corporate asset recovery", k: "Service", h: "services-corporate.html", i: "svc-corporate.jpg", f: "business", w: "business company embezzlement employee shareholder dispute judgment vendor invoice enforcement" },
-      { t: "Debt consultation", k: "Service", h: "services-debt.html", i: "svc-debt.jpg", f: "business", w: "debt collections collector loan restructure creditor negotiate" },
-      { t: "Reputation & records", k: "Service", h: "services-reputation.html", i: "svc-reputation.jpg", f: "", w: "credit report records sanctions screening filing reputation identity" },
-      { t: "How do I recover my stolen cryptocurrency?", k: "Guide · 8 min", h: "blog-recover-stolen-cryptocurrency.html", i: "case-crypto.jpg", f: "crypto guide", w: "stolen crypto bitcoin wallet exchange recover hacked" },
-      { t: "How fake brokerage apps drain accounts in 4 days", k: "Guide · 5 min", h: "blog-fake-brokerage.html", i: "case-broker.jpg", f: "investment crypto guide", w: "trading app withdraw withdrawal fee tax clearance broker platform usdt" },
-      { t: "How I recovered $40,000 USDT from an investment scammer", k: "Case story · 8 min", h: "blog-recovered-40000-usdt.html", i: "case-crypto.jpg", f: "crypto investment guide", w: "usdt tether investment scammer recovered" },
-      { t: "Wire-transfer recall: the first 24 hours decide", k: "Explainer · 6 min", h: "blog-wire-recall.html", i: "widget.jpg", f: "wire guide", w: "wire recall swift 24 hours bank freeze" },
-      { t: "Are you still secretly contacting your scammer?", k: "Personal story · 9 min", h: "blog-secretly-contacting-scammer.html", i: "case-app.jpg", f: "guide", w: "romance scammer contact messages relationship" },
-      { t: "USDT scam alerts: what changed in Q1", k: "Alert · 4 min", h: "blog-usdt-alerts.html", i: "svc-wire.jpg", f: "crypto guide", w: "usdt tether alert scam tron" },
-      { t: "Navigating your finances in this world of dark technology", k: "Guide · 7 min", h: "blog-dark-technology-finances.html", i: "hero.jpg", f: "guide", w: "deepfake ai phishing technology finances" }
+      { t: "Crypto & digital asset recovery", k: "Service", h: "services-crypto.html", i: "svc-crypto-240.webp", f: "crypto", w: "bitcoin btc ethereum eth usdt usdc stablecoin wallet exchange stolen theft hack seed coin token" },
+      { t: "Investment fraud recovery", k: "Service", h: "services-investment.html", i: "svc-investment-240.webp", f: "investment", w: "ponzi advance fee romance signal group trading platform broker returns fund pig butchering" },
+      { t: "Wire transfer fraud help", k: "Service", h: "services-wire.html", i: "svc-wire-240.webp", f: "wire", w: "wire swift bank transfer recall escrow closing email invoice redirect business email compromise ach zelle" },
+      { t: "Corporate asset recovery", k: "Service", h: "services-corporate.html", i: "svc-corporate-240.webp", f: "business", w: "business company embezzlement employee shareholder dispute judgment vendor invoice enforcement" },
+      { t: "Debt consultation", k: "Service", h: "services-debt.html", i: "svc-debt-240.webp", f: "business", w: "debt collections collector loan restructure creditor negotiate" },
+      { t: "Reputation & records", k: "Service", h: "services-reputation.html", i: "svc-reputation-240.webp", f: "", w: "credit report records sanctions screening filing reputation identity" },
+      { t: "How do I recover my stolen cryptocurrency?", k: "Guide · 8 min", h: "blog-recover-stolen-cryptocurrency.html", i: "case-crypto-240.webp", f: "crypto guide", w: "stolen crypto bitcoin wallet exchange recover hacked" },
+      { t: "How fake brokerage apps drain accounts in 4 days", k: "Guide · 5 min", h: "blog-fake-brokerage.html", i: "case-broker-240.webp", f: "investment crypto guide", w: "trading app withdraw withdrawal fee tax clearance broker platform usdt" },
+      { t: "How I recovered $40,000 USDT from an investment scammer", k: "Case story · 8 min", h: "blog-recovered-40000-usdt.html", i: "case-crypto-240.webp", f: "crypto investment guide", w: "usdt tether investment scammer recovered" },
+      { t: "Wire-transfer recall: the first 24 hours decide", k: "Explainer · 6 min", h: "blog-wire-recall.html", i: "widget-240.webp", f: "wire guide", w: "wire recall swift 24 hours bank freeze" },
+      { t: "Are you still secretly contacting your scammer?", k: "Personal story · 9 min", h: "blog-secretly-contacting-scammer.html", i: "case-app-240.webp", f: "guide", w: "romance scammer contact messages relationship" },
+      { t: "USDT scam alerts: what changed in Q1", k: "Alert · 4 min", h: "blog-usdt-alerts.html", i: "svc-wire-240.webp", f: "crypto guide", w: "usdt tether alert scam tron" },
+      { t: "Navigating your finances in this world of dark technology", k: "Guide · 7 min", h: "blog-dark-technology-finances.html", i: "hero-800.webp", f: "guide", w: "deepfake ai phishing technology finances" }
     ];
     var out = $("[data-find-results]"), chips = $$("[data-find-filters] .lp-chip");
     function render() {
