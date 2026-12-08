@@ -7,7 +7,7 @@ All links are internal to levelplainpro.com; official sources are cited as text.
 import html, json, os
 
 BASE = "https://levelplainpro.com/"
-CSS_VERSION = "20261208t"
+CSS_VERSION = "20261208u"
 TOOLS = [
     ("/claims/", "Compensation tracker"),
     ("/scam-tax-deduction.html", "Scam tax deduction checker"),

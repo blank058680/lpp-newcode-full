@@ -1071,3 +1071,31 @@ button.lp-chip { cursor: pointer; }
   .claim-meta { grid-template-columns: 1fr; gap: 2px; }
   .claim-meta dd { margin-bottom: 8px; }
 }
+
+/* Scam tax deduction checker */
+.tax-form { background: var(--surface); border-radius: 24px; padding: clamp(18px, 3vw, 28px); display: grid; gap: 16px; }
+.tax-step { border: 0; padding: 0; margin: 0; display: grid; gap: 8px; }
+.tax-step legend { font-family: var(--serif); font-size: clamp(22px, 1.2rem + .8vw, 28px); line-height: 1.15; margin-bottom: 10px; padding: 0; }
+.tax-step legend.sub { margin-top: 14px; }
+.tax-form.js-steps .tax-step[hidden] { display: none; }
+.tax-step .opt { display: flex; gap: 10px; align-items: flex-start; padding: 12px 14px; border-radius: 14px; background: var(--card); box-shadow: inset 0 0 0 1px var(--line); font-size: 15px; cursor: pointer; }
+.tax-step .opt:has(input:checked) { box-shadow: inset 0 0 0 2px var(--accent); }
+.tax-step .opt input { margin-top: 4px; accent-color: var(--accent); }
+.tax-step select, .tax-step input[type=number] { font: inherit; font-size: 16px; height: 46px; padding: 0 12px; border-radius: 12px; border: 0; background: var(--card); box-shadow: inset 0 0 0 1px var(--line); max-width: 340px; }
+.tax-nav { display: flex; align-items: center; justify-content: space-between; gap: 10px; }
+.tax-progress { font-size: 13px; color: var(--muted); }
+.tax-result:focus { outline: none; }
+.tax-card { border-radius: 24px; padding: clamp(20px, 3vw, 30px); display: grid; gap: 10px; background: var(--card); box-shadow: inset 0 0 0 1px var(--line); }
+.tax-card.yes { background: var(--sage); box-shadow: none; }
+.tax-card.no { background: var(--peach); box-shadow: none; }
+.tax-card.unclear { background: var(--sky); box-shadow: none; }
+.tax-card h3 { font-size: clamp(30px, 1.6rem + 1.4vw, 42px); margin: 0; }
+.tax-card p { font-size: 15px; max-width: 70ch; }
+.tax-disclaimer { font-size: 13px !important; color: var(--muted); border-top: 1px solid var(--line); padding-top: 10px; }
+.tax-card .btn { justify-self: start; }
+.table-wrap { overflow-x: auto; margin-top: 10px; }
+.tax-table { width: 100%; border-collapse: collapse; font-size: 14px; min-width: 560px; }
+.tax-table th, .tax-table td { text-align: left; vertical-align: top; padding: 12px 10px; border-bottom: 1px solid var(--line); }
+.tax-table th { font-size: 12.5px; color: var(--muted); font-weight: 500; }
+.tax-table small { color: var(--muted); }
+.tax-form[hidden], .tax-result[hidden] { display: none; }
