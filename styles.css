@@ -1132,3 +1132,38 @@ button.lp-chip { cursor: pointer; }
 .tool-cta-panel h2 { font-size: clamp(28px, 1.5rem + 1.2vw, 38px); margin: 0 0 6px; }
 .tool-cta-panel p { color: var(--muted); max-width: 52ch; font-size: 15px; }
 @media (max-width: 860px) { .tool-cta { order: 2; } .tool-nav { order: 3; } }
+
+/* Federal crypto seizure tracker */
+.seiz-chart { margin: 12px 0 0; }
+.seiz-chart svg { width: 100%; height: auto; display: block; }
+.seiz-chart .ax { font: 11px var(--sans); fill: var(--muted); }
+.seiz-chart .grid { stroke: var(--line); }
+.seiz-chart figcaption { font-size: 12.5px; color: var(--muted); margin-top: 8px; max-width: 80ch; }
+.cmp { display: grid; gap: 8px; margin-top: 10px; }
+.cmp-row { display: grid; grid-template-columns: 70px 1fr 1.4fr; gap: 14px; align-items: start; padding: 14px 16px; border-radius: 16px; background: var(--card); box-shadow: inset 0 0 0 1px var(--line); font-size: 14px; }
+.cmp-row > b { font-family: var(--serif); font-weight: 400; font-size: 26px; line-height: 1; }
+.cmp-row strong { display: block; font-family: var(--serif); font-weight: 400; font-size: 24px; }
+.cmp-row small { display: block; font-size: 11.5px; color: var(--muted); }
+.sf-list { list-style: none; padding: 0 !important; display: grid; gap: 6px; }
+.sf-list li { padding: 10px 14px; border-radius: 12px; background: var(--surface); font-size: 14px; }
+.sf-list small, .seiz-table small { display: block; font-size: 11.5px; color: var(--muted); word-break: break-word; }
+.seiz-table { width: 100%; border-collapse: collapse; font-size: 13.5px; margin-top: 8px; }
+.seiz-table caption { text-align: left; font-size: 12.5px; color: var(--muted); padding-bottom: 8px; }
+.seiz-table th, .seiz-table td { text-align: left; vertical-align: top; padding: 12px 10px; border-bottom: 1px solid var(--line); }
+.seiz-table th { font-size: 12px; color: var(--muted); font-weight: 500; }
+.seiz-table tr[hidden] { display: none; }
+.seiz-table td b { font-weight: 600; }
+.seiz-table details summary { cursor: pointer; color: var(--accent); font-size: 12.5px; }
+.seiz-table q { display: block; margin: 6px 0; font-size: 12.5px; }
+.badge.act-seizure, .badge.act-civil-forfeiture-complaint { background: var(--peach); }
+.badge.act-forfeiture-order { background: var(--sage); }
+.badge.act-return-announced, .badge.act-returned-to-victims { background: var(--sky); }
+@media (max-width: 860px) {
+  .cmp-row { grid-template-columns: 1fr; }
+  .seiz-table thead { display: none; }
+  .seiz-table, .seiz-table tbody, .seiz-table tr, .seiz-table td { display: block; width: 100%; }
+  .seiz-table tr { padding: 10px 0; border-bottom: 1px solid var(--line); }
+  .seiz-table td { border: 0; padding: 4px 0; }
+  .seiz-table td::before { content: attr(data-label); display: block; font-size: 11px; color: var(--muted); }
+}
+@media (max-width: 860px) { .seiz-table caption { display: block; width: 100%; } }

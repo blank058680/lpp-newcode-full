@@ -1,0 +1,1113 @@
+{
+ "dataset": "US government crypto seizures and forfeitures in scam and fraud cases",
+ "start_date": "2024-01-01",
+ "last_updated": "2026-12-08",
+ "records": [
+  {
+   "id": "2024-03-ndill-01",
+   "case_id": "2024-03-ndill-01",
+   "case_name": "United States Seizes $1.4 Million in Cryptocurrency Linked to Alleged Tech Support Scam",
+   "district": "N.D. Ill.",
+   "agency_lead": [
+    "FBI"
+   ],
+   "announcement_date": "2024-03-08",
+   "action": "seizure",
+   "asset_types": [
+    "USDT"
+   ],
+   "amount_usd_as_announced": 1400000,
+   "amount_native": "Approximately $1.4 million of Tether (USDT)",
+   "scam_types": [
+    "tech-support"
+   ],
+   "victims": null,
+   "remission_url": null,
+   "petition_deadline": null,
+   "source_url": "https://www.justice.gov/usao-ndil/pr/united-states-seizes-14-million-cryptocurrency-linked-alleged-tech-support-scam",
+   "source_quote": "Attorney's Office in Chicago has seized approximately $1.4 million of Tether (USDT), a cryptocurrency pegged to the U.S. dollar.",
+   "notes": "",
+   "last_checked": "2026-12-08"
+  },
+  {
+   "id": "2024-03-dmass-02",
+   "case_id": "2024-03-dmass-02",
+   "case_name": "United States Files Forfeiture Action to Recover Cryptocurrency Traceable to Pig Butchering Romance Scam",
+   "district": "D. Mass.",
+   "agency_lead": [
+    "USSS"
+   ],
+   "announcement_date": "2024-03-13",
+   "action": "civil-forfeiture-complaint",
+   "asset_types": [
+    "USDC",
+    "USDT",
+    "other"
+   ],
+   "amount_usd_as_announced": null,
+   "amount_native": "299,457.4 USDC; 1,455,305.997648 USDT; 102,278.515015 TRX; 3,032.1689461 SOL; 67.79400436 BNB; 13,703.955431 ADA; 0.54151495 ETH",
+   "scam_types": [
+    "romance",
+    "crypto-investment"
+   ],
+   "victims": "Accounts associated with funds from 36 other fraud victims",
+   "remission_url": null,
+   "petition_deadline": null,
+   "source_url": "https://www.justice.gov/usao-ma/pr/united-states-files-forfeiture-action-recover-cryptocurrency-traceable-pig-butchering",
+   "source_quote": "Specifically, the government seeks to forfeit 299,457.4 USD Coin (USDC), 1,455,305.997648 Tether (USDT), 102,278.515015 Tron (TRX), 3,032.1689461 Solana (SOL), 67.79400436 Binance Coin (BNB), 13,703.955431 Cardano (ADA) and 0.54151495 Ether (ETH) seized from two accounts located at Binance.",
+   "notes": "No US dollar value stated in the release.",
+   "last_checked": "2026-12-08"
+  },
+  {
+   "id": "2024-07-ddc-03",
+   "case_id": "2024-07-ddc-03",
+   "case_name": "U.S. files Civil Forfeiture Action to Recover Cryptocurrency Worth $2.5 Million for Victims of Pig Butchering Scheme",
+   "district": "D.D.C.",
+   "agency_lead": [
+    "FBI"
+   ],
+   "announcement_date": "2024-07-16",
+   "action": "civil-forfeiture-complaint",
+   "asset_types": [
+    "USDT"
+   ],
+   "amount_usd_as_announced": 2500000,
+   "amount_native": "2,546,415.01 USDT",
+   "scam_types": [
+    "crypto-investment"
+   ],
+   "victims": null,
+   "remission_url": null,
+   "petition_deadline": null,
+   "source_url": "https://www.justice.gov/usao-dc/pr/us-files-civil-forfeiture-action-recover-cryptocurrency-worth-25-million-victims-pig",
+   "source_quote": "Specifically, the government seeks to forfeit 2,546,415.01 USDT Coin (USDT) seized from two accounts controlled by a perpetrator in Thailand.",
+   "notes": "USD value from the release headline.",
+   "last_checked": "2026-12-08"
+  },
+  {
+   "id": "2024-08-ednc-04",
+   "case_id": "2024-08-ednc-04",
+   "case_name": "Investment Fraud Disrupted by Seizure of $5 Million in Cryptocurrency",
+   "district": "E.D.N.C.",
+   "agency_lead": [
+    "FBI"
+   ],
+   "announcement_date": "2024-08-22",
+   "action": "seizure",
+   "asset_types": [
+    "USDT"
+   ],
+   "amount_usd_as_announced": 5000000,
+   "amount_native": "Nearly $5 million worth of Tether",
+   "scam_types": [
+    "crypto-investment"
+   ],
+   "victims": null,
+   "remission_url": null,
+   "petition_deadline": null,
+   "source_url": "https://www.justice.gov/usao-ednc/pr/investment-fraud-disrupted-seizure-5-million-cryptocurrency",
+   "source_quote": "The United States Attorney for the Eastern District of North Carolina announced the seizure of nearly $5 million worth of Tether, a cryptocurrency pegged to the U.S. dollar.",
+   "notes": "Announced as \"nearly $5 million\".",
+   "last_checked": "2026-12-08"
+  },
+  {
+   "id": "2024-09-ddc-05",
+   "case_id": "2024-09-ddc-05",
+   "case_name": "United States Seizes More than $6 Million in Alleged Proceeds of a Crypto-Confidence Scheme",
+   "district": "D.D.C.",
+   "agency_lead": [
+    "FBI"
+   ],
+   "announcement_date": "2024-09-26",
+   "action": "seizure",
+   "asset_types": [
+    "other"
+   ],
+   "amount_usd_as_announced": 6000000,
+   "amount_native": "Over $6 million worth of cryptocurrency",
+   "scam_types": [
+    "crypto-investment"
+   ],
+   "victims": null,
+   "remission_url": null,
+   "petition_deadline": null,
+   "source_url": "https://www.justice.gov/usao-dc/pr/united-states-seizes-more-6-million-alleged-proceeds-crypto-confidence-scheme",
+   "source_quote": "The United States seized over $6 million worth of cryptocurrency from perpetrators overseas.",
+   "notes": "Announced as \"over $6 million\".",
+   "last_checked": "2026-12-08"
+  },
+  {
+   "id": "2024-10-ndohio-06",
+   "case_id": "2024-10-ndohio-06",
+   "case_name": "United States Seeks to Forfeit 200,000 Tether (USDT) Cryptocurrency, Valued at $200,000",
+   "district": "N.D. Ohio",
+   "agency_lead": [
+    "FBI"
+   ],
+   "announcement_date": "2024-10-04",
+   "action": "civil-forfeiture-complaint",
+   "asset_types": [
+    "USDT"
+   ],
+   "amount_usd_as_announced": 200000,
+   "amount_native": "200,000 USDT",
+   "scam_types": [
+    "account-takeover"
+   ],
+   "victims": "One victim",
+   "remission_url": null,
+   "petition_deadline": null,
+   "source_url": "https://www.justice.gov/usao-ndoh/pr/united-states-seeks-forfeit-200000-tether-usdt-cryptocurrency-valued-200000",
+   "source_quote": "The United States filed a civil complaint in forfeiture against a total of 200,000 Tether (\"USDT\") cryptocurrency, valued at approximately $200,000.",
+   "notes": "Bitcoin was fraudulently transferred out of the victim's wallet.",
+   "last_checked": "2026-12-08"
+  },
+  {
+   "id": "2024-11-ndohio-07",
+   "case_id": "2024-11-ndohio-07",
+   "case_name": "Ohio Man Deceived into Transferring Life Savings in Cryptocurrency Scam",
+   "district": "N.D. Ohio",
+   "agency_lead": [
+    "FBI"
+   ],
+   "announcement_date": "2024-11-26",
+   "action": "civil-forfeiture-complaint",
+   "asset_types": [
+    "USDT"
+   ],
+   "amount_usd_as_announced": 947883,
+   "amount_native": "947,883 USDT",
+   "scam_types": [
+    "tech-support"
+   ],
+   "victims": "One victim",
+   "remission_url": null,
+   "petition_deadline": null,
+   "source_url": "https://www.justice.gov/usao-ndoh/pr/ohio-man-deceived-transferring-life-savings-cryptocurrency-scam",
+   "source_quote": "The United States Attorney's Office for the Northern District of Ohio has filed a civil complaint in forfeiture against 947,883 Tether (USDT) cryptocurrency, valued at approximately $947,883.",
+   "notes": "",
+   "last_checked": "2026-12-08"
+  },
+  {
+   "id": "2024-12-wdwash-08",
+   "case_id": "2024-12-wdwash-08",
+   "case_name": "U.S. Attorney's Office forfeits cryptocurrency and helps victims of business email compromise fraud scheme",
+   "district": "W.D. Wash.",
+   "agency_lead": [
+    "USSS"
+   ],
+   "announcement_date": "2024-12-16",
+   "action": "civil-forfeiture-complaint",
+   "asset_types": [
+    "BTC"
+   ],
+   "amount_usd_as_announced": 900000,
+   "amount_native": "Approximately 32.68 BTC",
+   "scam_types": [
+    "bec-wire"
+   ],
+   "victims": "Ten victims have filed claims",
+   "remission_url": null,
+   "petition_deadline": null,
+   "source_url": "https://www.justice.gov/usao-wdwa/pr/us-attorneys-office-forfeits-cryptocurrency-and-helps-victims-business-email",
+   "source_quote": "Acting quickly, law enforcement seized approximately 32.68 Bitcoin, then worth about $900,000, from the fraudsters' cryptocurrency wallet.",
+   "notes": "Value at the time of seizure. The release says the bitcoin's value has more than tripled since.",
+   "last_checked": "2026-12-08"
+  },
+  {
+   "id": "2025-02-dmass-09",
+   "case_id": "2025-02-dmass-09",
+   "case_name": "United States Attorney's Office Files Civil Forfeiture Action to Recover Proceeds of Cryptocurrency Investment Fraud Scheme",
+   "district": "D. Mass.",
+   "agency_lead": [
+    "USSS"
+   ],
+   "announcement_date": "2025-02-19",
+   "action": "civil-forfeiture-complaint",
+   "asset_types": [
+    "BTC",
+    "USDT",
+    "ETH",
+    "other"
+   ],
+   "amount_usd_as_announced": 1000000,
+   "amount_native": "7.23918814 BTC; 14,120 USDT; 105.75351403 ETH; and several other cryptocurrencies",
+   "scam_types": [
+    "crypto-investment"
+   ],
+   "victims": "Three additional victims identified",
+   "remission_url": null,
+   "petition_deadline": null,
+   "source_url": "https://www.justice.gov/usao-ma/pr/united-states-attorneys-office-files-civil-forfeiture-action-recover-proceeds-0",
+   "source_quote": "The cryptocurrency currently has an estimated value of more than $1 million.",
+   "notes": "Announced as \"more than $1 million\".",
+   "last_checked": "2026-12-08"
+  },
+  {
+   "id": "2025-02-ndohio-10",
+   "case_id": "2025-02-ndohio-10",
+   "case_name": "Ohio Woman Loses Life Savings in Cryptocurrency Investment Scam",
+   "district": "N.D. Ohio",
+   "agency_lead": [
+    "FBI"
+   ],
+   "announcement_date": "2025-02-28",
+   "action": "civil-forfeiture-complaint",
+   "asset_types": [
+    "USDT"
+   ],
+   "amount_usd_as_announced": 8200000,
+   "amount_native": "8,207,578 USDT",
+   "scam_types": [
+    "crypto-investment"
+   ],
+   "victims": "33 victims identified",
+   "remission_url": null,
+   "petition_deadline": null,
+   "source_url": "https://www.justice.gov/usao-ndoh/pr/ohio-woman-loses-life-savings-cryptocurrency-investment-scam",
+   "source_quote": "The United States Attorney's Office for the Northern District of Ohio has filed a civil complaint in forfeiture against 8,207,578 Tether (USDT) cryptocurrency, valued at more than $8.2 million.",
+   "notes": "Announced as \"more than $8.2 million\".",
+   "last_checked": "2026-12-08"
+  },
+  {
+   "id": "2025-05-ddc-11",
+   "case_id": "dc-lme-crypto-group",
+   "case_name": "United States Seizes More than $868,247 in Alleged Proceeds of a Cryptocurrency Confidence Scheme",
+   "district": "D.D.C.",
+   "agency_lead": [
+    "FBI"
+   ],
+   "announcement_date": "2025-05-23",
+   "action": "seizure",
+   "asset_types": [
+    "other"
+   ],
+   "amount_usd_as_announced": 868247,
+   "amount_native": "Over $868,247 worth of cryptocurrency",
+   "scam_types": [
+    "crypto-investment"
+   ],
+   "victims": null,
+   "remission_url": null,
+   "petition_deadline": null,
+   "source_url": "https://www.justice.gov/usao-dc/pr/united-states-seizes-more-868247-alleged-proceeds-cryptocurrency-confidence-scheme",
+   "source_quote": "The United States has seized over $868,247 worth of cryptocurrency from perpetrators of a cryptocurrency confidence scheme.",
+   "notes": "Same funds as the September 2025 forfeiture complaint; counted once in totals.",
+   "last_checked": "2026-12-08"
+  },
+  {
+   "id": "2025-06-ddc-12",
+   "case_id": "2025-06-ddc-12",
+   "case_name": "United States Files Civil Forfeiture Complaint Against $225M in Funds Involved in Cryptocurrency Investment Fraud Money Laundering",
+   "district": "D.D.C.",
+   "agency_lead": [
+    "FBI",
+    "USSS"
+   ],
+   "announcement_date": "2025-06-18",
+   "action": "civil-forfeiture-complaint",
+   "asset_types": [
+    "USDT"
+   ],
+   "amount_usd_as_announced": 225300000,
+   "amount_native": "Over $225.3 million in cryptocurrency",
+   "scam_types": [
+    "crypto-investment"
+   ],
+   "victims": "More than 400 suspected victims around the world",
+   "remission_url": null,
+   "petition_deadline": null,
+   "source_url": "https://www.justice.gov/opa/pr/united-states-files-civil-forfeiture-complaint-against-225m-funds-involved-cryptocurrency",
+   "source_quote": "\"This seizure of $225.3 million in funds linked to cryptocurrency investment scams marks the largest cryptocurrency seizure in U.S. Secret Service history.\"",
+   "notes": "Announced the same day by the U.S. Attorney's Office for D.C. as the largest-ever seizure related to crypto confidence scams.",
+   "last_checked": "2026-12-08"
+  },
+  {
+   "id": "2025-07-wdwash-13",
+   "case_id": "2025-07-wdwash-13",
+   "case_name": "U.S. commences civil action to forfeit $7.1 million in cryptocurrency tied to oil and gas storage fraud scheme",
+   "district": "W.D. Wash.",
+   "agency_lead": [
+    "HSI"
+   ],
+   "announcement_date": "2025-07-22",
+   "action": "civil-forfeiture-complaint",
+   "asset_types": [
+    "other"
+   ],
+   "amount_usd_as_announced": 7100000,
+   "amount_native": "Cryptocurrency valued at approximately $7.1 million",
+   "scam_types": [
+    "other-investment"
+   ],
+   "victims": "Dozens of victims",
+   "remission_url": null,
+   "petition_deadline": null,
+   "source_url": "https://www.justice.gov/usao-wdwa/pr/us-commences-civil-action-forfeit-71-million-cryptocurrency-tied-oil-and-gas-storage",
+   "source_quote": "The U.S. Attorney's Office, Western District of Washington today filed a civil action seeking the forfeiture of cryptocurrency valued at approximately $7.1 million seized in the investigation of an oil and gas related investment fraud scheme.",
+   "notes": "Seized by HSI in December 2024.",
+   "last_checked": "2026-12-08"
+  },
+  {
+   "id": "2025-07-wdmo-14",
+   "case_id": "2025-07-wdmo-14",
+   "case_name": "United States Disrupts Cryptocurrency Investment Fraud and Files Civil Forfeiture Complaint Against $325,000 in Funds",
+   "district": "W.D. Mo.",
+   "agency_lead": [
+    "FBI"
+   ],
+   "announcement_date": "2025-07-23",
+   "action": "civil-forfeiture-complaint",
+   "asset_types": [
+    "other"
+   ],
+   "amount_usd_as_announced": 325000,
+   "amount_native": "More than $325,000 in cryptocurrency",
+   "scam_types": [
+    "crypto-investment"
+   ],
+   "victims": "One victim lost more than $16 million",
+   "remission_url": null,
+   "petition_deadline": null,
+   "source_url": "https://www.justice.gov/usao-wdmo/pr/united-states-disrupts-cryptocurrency-investment-fraud-and-files-civil-forfeiture",
+   "source_quote": "The United States also filed a civil forfeiture complaint in the U.S. District Court for the Western District of Missouri against more than $325,000 in cryptocurrency seized from two addresses linked to the scam.",
+   "notes": "Fake \"Triangular\" investment platform.",
+   "last_checked": "2026-12-08"
+  },
+  {
+   "id": "2025-08-edva-15",
+   "case_id": "2025-08-edva-15",
+   "case_name": "United States uses civil asset forfeiture to recover $1.9M for victim of cryptocurrency investment scheme",
+   "district": "E.D. Va.",
+   "agency_lead": [
+    "FBI"
+   ],
+   "announcement_date": "2025-08-25",
+   "action": "forfeiture-order",
+   "asset_types": [
+    "other"
+   ],
+   "amount_usd_as_announced": 1971399.8,
+   "amount_native": "$1,971,399.80",
+   "scam_types": [
+    "crypto-investment"
+   ],
+   "victims": "One victim",
+   "remission_url": null,
+   "petition_deadline": null,
+   "source_url": "https://www.justice.gov/usao-edva/pr/united-states-uses-civil-asset-forfeiture-recover-19m-victim-cryptocurrency-investment",
+   "source_quote": "The U.S. Attorney's Office for the Eastern District of Virginia, through civil asset forfeiture, has recovered and cleared title to $1,971,399.80 in investment fraud proceeds and property involved in money laundering.",
+   "notes": "The release says the United States is in the process of returning the property to the victim.",
+   "last_checked": "2026-12-08"
+  },
+  {
+   "id": "2025-08-ndohio-16",
+   "case_id": "2025-08-ndohio-16",
+   "case_name": "Ohio Brother and Sister Lose More Than $1M in Cryptocurrency Investment Scam",
+   "district": "N.D. Ohio",
+   "agency_lead": [
+    "FBI"
+   ],
+   "announcement_date": "2025-08-27",
+   "action": "civil-forfeiture-complaint",
+   "asset_types": [
+    "USDT"
+   ],
+   "amount_usd_as_announced": 325060,
+   "amount_native": "325,060 USDT",
+   "scam_types": [
+    "crypto-investment"
+   ],
+   "victims": "Two victims (a brother and sister)",
+   "remission_url": null,
+   "petition_deadline": null,
+   "source_url": "https://www.justice.gov/usao-ndoh/pr/cryptocurrency-fraud-scam-victimized-ohio-brother-and-sister-losing-more-1m",
+   "source_quote": "On Aug. 27, 2025, the United States filed a civil complaint in forfeiture against a total of 325,060 Tether (USDT) cryptocurrency, valued at approximately $325,060.",
+   "notes": "",
+   "last_checked": "2026-12-08"
+  },
+  {
+   "id": "2025-09-ddc-17",
+   "case_id": "dc-lme-crypto-group",
+   "case_name": "Justice Department Seeks Forfeiture of $848,247 in Cryptocurrency from Confidence Scams",
+   "district": "D.D.C.",
+   "agency_lead": [
+    "FBI"
+   ],
+   "announcement_date": "2025-09-02",
+   "action": "civil-forfeiture-complaint",
+   "asset_types": [
+    "USDT"
+   ],
+   "amount_usd_as_announced": 868247,
+   "amount_native": "$868,247 in Tether (USDT)",
+   "scam_types": [
+    "crypto-investment"
+   ],
+   "victims": "At least four victims",
+   "remission_url": null,
+   "petition_deadline": null,
+   "source_url": "https://www.justice.gov/usao-dc/pr/justice-department-seeks-forfeiture-848247-cryptocurrency-confidence-scams",
+   "source_quote": "The Justice Department filed a civil forfeiture complaint today against $868,247 in Tether (USDT).",
+   "notes": "The release headline says $848,247 but its text says $868,247; the text figure is used. Same funds as the May 2025 seizure; counted once in totals.",
+   "last_checked": "2026-12-08"
+  },
+  {
+   "id": "2025-09-ndny-18",
+   "case_id": "2025-09-ndny-18",
+   "case_name": "United States Files Forfeiture Action Against More Than $12 Million in Funds Involved in Cryptocurrency Investment Fraud",
+   "district": "N.D.N.Y.",
+   "agency_lead": [
+    "FBI"
+   ],
+   "announcement_date": "2025-09-09",
+   "action": "civil-forfeiture-complaint",
+   "asset_types": [
+    "USDT"
+   ],
+   "amount_usd_as_announced": 12000000,
+   "amount_native": "More than $12 million in Tether",
+   "scam_types": [
+    "crypto-investment"
+   ],
+   "victims": "10 victims who lost more than $10.3 million",
+   "remission_url": null,
+   "petition_deadline": null,
+   "source_url": "https://www.justice.gov/usao-ndny/pr/united-states-files-forfeiture-action-against-more-12-million-funds-involved",
+   "source_quote": "The United States Attorney's Office filed a civil forfeiture complaint on Friday against more than $12 million in Tether cryptocurrency relating to a cryptocurrency investment fraud scheme.",
+   "notes": "Fake \"ShakepayEX\" exchange site.",
+   "last_checked": "2026-12-08"
+  },
+  {
+   "id": "2025-09-ddc-19",
+   "case_id": "2025-09-ddc-19",
+   "case_name": "Justice Department Seeks Forfeiture of Over $5 Million in Bitcoin Stolen in SIM Swapping Scams",
+   "district": "D.D.C.",
+   "agency_lead": [
+    "FBI"
+   ],
+   "announcement_date": "2025-09-09",
+   "action": "civil-forfeiture-complaint",
+   "asset_types": [
+    "BTC"
+   ],
+   "amount_usd_as_announced": 5000000,
+   "amount_native": "Over $5 million in bitcoin",
+   "scam_types": [
+    "account-takeover"
+   ],
+   "victims": "Five victims",
+   "remission_url": null,
+   "petition_deadline": null,
+   "source_url": "https://www.justice.gov/usao-dc/pr/justice-department-seeks-forfeiture-over-5-million-bitcoin-stolen-sim-swapping-scams",
+   "source_quote": "The Justice Department has filed a civil forfeiture complaint against over $5 million in bitcoin (BTC).",
+   "notes": "SIM-swap account takeovers.",
+   "last_checked": "2026-12-08"
+  },
+  {
+   "id": "2025-10-edny-20",
+   "case_id": "2025-10-edny-20",
+   "case_name": "Chairman of Prince Group Indicted for Operating Cambodian Forced Labor Scam Compounds Engaged in Cryptocurrency Fraud Schemes",
+   "district": "E.D.N.Y.",
+   "agency_lead": [
+    "FBI"
+   ],
+   "announcement_date": "2025-10-14",
+   "action": "civil-forfeiture-complaint",
+   "asset_types": [
+    "BTC"
+   ],
+   "amount_usd_as_announced": 15000000000,
+   "amount_native": "Approximately 127,271 bitcoin",
+   "scam_types": [
+    "crypto-investment"
+   ],
+   "victims": "Network laundered funds from over 250 victims in New York and across the country",
+   "remission_url": null,
+   "petition_deadline": null,
+   "source_url": "https://www.justice.gov/opa/pr/chairman-prince-group-indicted-operating-cambodian-forced-labor-scam-compounds-engaged",
+   "source_quote": "The U.S. Attorney's Office for the Eastern District of New York and the Justice Department's National Security Division also filed today a civil forfeiture complaint against approximately 127,271 Bitcoin, currently worth approximately $15 billion.",
+   "notes": "Value as announced on the filing day. The Justice Department described it as the largest forfeiture action in its history.",
+   "last_checked": "2026-12-08"
+  },
+  {
+   "id": "2025-11-sdga-21",
+   "case_id": "2025-11-sdga-21",
+   "case_name": "U.S. Attorney Heap Announces Forfeiture of Over $1 Million in Cryptocurrency as a Result of a Fraud and Money Laundering Investigation",
+   "district": "S.D. Ga.",
+   "agency_lead": [
+    "USSS"
+   ],
+   "announcement_date": "2025-11-13",
+   "action": "forfeiture-order",
+   "asset_types": [
+    "other"
+   ],
+   "amount_usd_as_announced": 1185922.91,
+   "amount_native": "Approximately $1,185,922.91 of cryptocurrency (liquidated)",
+   "scam_types": [
+    "other"
+   ],
+   "victims": null,
+   "remission_url": null,
+   "petition_deadline": null,
+   "source_url": "https://www.justice.gov/usao-sdga/pr/us-attorney-heap-announces-forfeiture-over-1-million-cryptocurrency-result-fraud-and",
+   "source_quote": "The government has seized and forfeited approximately $1,185,922.91 of cryptocurrency, which was recently liquidated into U.S. currency.",
+   "notes": "Fraud targeting real estate agents. The office is working to identify eligible victims.",
+   "last_checked": "2026-12-08"
+  },
+  {
+   "id": "2025-11-sdga-22",
+   "case_id": "2025-11-sdga-22",
+   "case_name": "U.S. Attorney Heap Announces Forfeiture of Cryptocurrency and Return of Fraud Proceeds to Victim",
+   "district": "S.D. Ga.",
+   "agency_lead": [
+    "FBI"
+   ],
+   "announcement_date": "2025-11-24",
+   "action": "returned-to-victims",
+   "asset_types": [
+    "other"
+   ],
+   "amount_usd_as_announced": 84327.5,
+   "amount_native": "Approximately $84,327.50",
+   "scam_types": [
+    "other"
+   ],
+   "victims": "One victim",
+   "remission_url": null,
+   "petition_deadline": null,
+   "source_url": "https://www.justice.gov/usao-sdga/pr/us-attorney-heap-announces-forfeiture-cryptocurrency-and-return-fraud-proceeds-victim",
+   "source_quote": "The government has forfeited, liquidated, and returned approximately $84,327.50 to a victim of cryptocurrency theft.",
+   "notes": "",
+   "last_checked": "2026-12-08"
+  },
+  {
+   "id": "2025-12-edva-23",
+   "case_id": "2025-12-edva-23",
+   "case_name": "United States uses civil asset forfeiture to recover nearly $1.7M for victims of cryptocurrency investment scam",
+   "district": "E.D. Va.",
+   "agency_lead": [
+    "USSS"
+   ],
+   "announcement_date": "2025-12-05",
+   "action": "forfeiture-order",
+   "asset_types": [
+    "USDT",
+    "other"
+   ],
+   "amount_usd_as_announced": 1700000,
+   "amount_native": "420,740.422314 USDT and 1,249,996.15 BUSD",
+   "scam_types": [
+    "crypto-investment"
+   ],
+   "victims": "Two victims",
+   "remission_url": null,
+   "petition_deadline": null,
+   "source_url": "https://www.justice.gov/usao-edva/pr/united-states-uses-civil-asset-forfeiture-recover-nearly-17m-victims-cryptocurrency",
+   "source_quote": "The U.S. Attorney's Office for the Eastern District of Virginia has recovered and cleared title to 420,740.422314 USDT and 1,249,996.15 BUSD, representing cryptocurrency investment fraud proceeds and property involved in money laundering.",
+   "notes": "USD from the release headline (\"nearly $1.7M\"). The release says the property is being returned to the victims.",
+   "last_checked": "2026-12-08"
+  },
+  {
+   "id": "2025-12-mdla-24",
+   "case_id": "2025-12-mdla-24",
+   "case_name": "Over $200,000 in Cryptocurrency Forfeited in Scam Involving Elderly Victims",
+   "district": "M.D. La.",
+   "agency_lead": [
+    "USSS"
+   ],
+   "announcement_date": "2025-12-18",
+   "action": "forfeiture-order",
+   "asset_types": [
+    "BTC",
+    "USDT"
+   ],
+   "amount_usd_as_announced": 200000,
+   "amount_native": "1.96356404 BTC and 60,139.5734 USDT",
+   "scam_types": [
+    "impersonation"
+   ],
+   "victims": "At least four elderly victims",
+   "remission_url": null,
+   "petition_deadline": null,
+   "source_url": "https://www.justice.gov/usao-mdla/pr/over-200000-cryptocurrency-forfeited-scam-involving-elderly-victims",
+   "source_quote": "On December 15, 2025, a Final Order of Forfeiture was signed in a civil forfeiture action which formally forfeited 1.96356404 BTC and 60,139.5734 USDT.",
+   "notes": "Announced as \"over $200,000\". Victims sent cash through bitcoin ATMs.",
+   "last_checked": "2026-12-08"
+  },
+  {
+   "id": "2025-12-ednc-25",
+   "case_id": "2025-12-ednc-25",
+   "case_name": "Department of Justice Agents Seize $8.5 Million in Cryptocurrency and Disrupt Investment Fraud Scheme",
+   "district": "E.D.N.C.",
+   "agency_lead": [
+    "FBI"
+   ],
+   "announcement_date": "2025-12-18",
+   "action": "seizure",
+   "asset_types": [
+    "USDT"
+   ],
+   "amount_usd_as_announced": 8500000,
+   "amount_native": "Nearly $8.5 million worth of Tether",
+   "scam_types": [
+    "crypto-investment"
+   ],
+   "victims": null,
+   "remission_url": null,
+   "petition_deadline": null,
+   "source_url": "https://www.justice.gov/usao-ednc/pr/department-justice-agents-seize-85-million-cryptocurrency-and-disrupt-investment-fraud",
+   "source_quote": "Federal agents seized nearly $8.5 million worth of Tether, a cryptocurrency pegged to the U.S. dollar.",
+   "notes": "Announced as \"nearly $8.5 million\". The release also lists earlier seizures by the same office; only the new seizure is recorded here.",
+   "last_checked": "2026-12-08"
+  },
+  {
+   "id": "2025-12-wdmo-26",
+   "case_id": "2025-12-wdmo-26",
+   "case_name": "United States Files Forfeiture Action Against $1.2 Million Involved in Cryptocurrency Investment Fraud and Money Laundering",
+   "district": "W.D. Mo.",
+   "agency_lead": [
+    "FBI"
+   ],
+   "announcement_date": "2025-12-19",
+   "action": "civil-forfeiture-complaint",
+   "asset_types": [
+    "other"
+   ],
+   "amount_usd_as_announced": 1200000,
+   "amount_native": "Approximately $1.2 million in digital currency",
+   "scam_types": [
+    "crypto-investment"
+   ],
+   "victims": null,
+   "remission_url": null,
+   "petition_deadline": null,
+   "source_url": "https://www.justice.gov/usao-wdmo/pr/united-states-files-forfeiture-action-against-12-million-involved-cryptocurrency",
+   "source_quote": "A civil forfeiture complaint has been filed in federal court against approximately $1.2 million in digital currency seized by the government in connection to a fraudulent online investment scheme.",
+   "notes": "Fake \"TMGM\" and \"NEEX\" platforms.",
+   "last_checked": "2026-12-08"
+  },
+  {
+   "id": "2026-01-dmass-27",
+   "case_id": "2026-01-dmass-27",
+   "case_name": "United States Attorney's Office Files Civil Forfeiture Action to Recover Proceeds of Cryptocurrency Investment Fraud Scheme",
+   "district": "D. Mass.",
+   "agency_lead": [
+    "FBI"
+   ],
+   "announcement_date": "2026-01-12",
+   "action": "civil-forfeiture-complaint",
+   "asset_types": [
+    "USDT"
+   ],
+   "amount_usd_as_announced": 200000,
+   "amount_native": "200,000.039646 USDT",
+   "scam_types": [
+    "crypto-investment"
+   ],
+   "victims": "One victim",
+   "remission_url": null,
+   "petition_deadline": null,
+   "source_url": "https://www.justice.gov/usao-ma/pr/united-states-attorneys-office-files-civil-forfeiture-action-recover-proceeds-1",
+   "source_quote": "The cryptocurrency currently has an estimated value of approximately $200,000.",
+   "notes": "",
+   "last_checked": "2026-12-08"
+  },
+  {
+   "id": "2026-02-ednc-28",
+   "case_id": "2026-02-ednc-28",
+   "case_name": "U.S. Attorney's Office EDNC Announces Seizure of $61 Million Dollars' Worth of Cryptocurrency",
+   "district": "E.D.N.C.",
+   "agency_lead": [
+    "HSI"
+   ],
+   "announcement_date": "2026-02-24",
+   "action": "seizure",
+   "asset_types": [
+    "USDT"
+   ],
+   "amount_usd_as_announced": 61000000,
+   "amount_native": "Over $61 million worth of Tether",
+   "scam_types": [
+    "crypto-investment"
+   ],
+   "victims": null,
+   "remission_url": null,
+   "petition_deadline": null,
+   "source_url": "https://www.justice.gov/usao-ednc/pr/us-attorneys-office-ednc-announces-seizure-61-million-dollars-worth-cryptocurrency",
+   "source_quote": "Federal agents seized over $61 million worth of Tether, a cryptocurrency pegged to the U.S. dollar.",
+   "notes": "Announced as \"over $61 million\".",
+   "last_checked": "2026-12-08"
+  },
+  {
+   "id": "2026-03-dmass-29",
+   "case_id": "2026-03-dmass-29",
+   "case_name": "United States Attorney's Office Files Civil Forfeiture Action to Recover Cryptocurrency Involved in Money Laundering Scheme",
+   "district": "D. Mass.",
+   "agency_lead": [
+    "FBI"
+   ],
+   "announcement_date": "2026-03-02",
+   "action": "civil-forfeiture-complaint",
+   "asset_types": [
+    "USDT"
+   ],
+   "amount_usd_as_announced": 327829,
+   "amount_native": "327,829.720952 USDT",
+   "scam_types": [
+    "romance"
+   ],
+   "victims": "One victim",
+   "remission_url": null,
+   "petition_deadline": null,
+   "source_url": "https://www.justice.gov/usao-ma/pr/united-states-attorneys-office-files-civil-forfeiture-action-recover-cryptocurrency",
+   "source_quote": "The cryptocurrency currently has an estimated value of approximately $327,829.",
+   "notes": "",
+   "last_checked": "2026-12-08"
+  },
+  {
+   "id": "2026-03-dmass-30",
+   "case_id": "2026-03-dmass-30",
+   "case_name": "United States Attorney's Office Files Civil Forfeiture Action to Recover $3.4 Million in Cryptocurrency",
+   "district": "D. Mass.",
+   "agency_lead": [
+    "FBI"
+   ],
+   "announcement_date": "2026-03-10",
+   "action": "civil-forfeiture-complaint",
+   "asset_types": [
+    "USDT"
+   ],
+   "amount_usd_as_announced": 3400000,
+   "amount_native": "Approximately 3,444,470 USDT",
+   "scam_types": [
+    "crypto-investment"
+   ],
+   "victims": null,
+   "remission_url": null,
+   "petition_deadline": null,
+   "source_url": "https://www.justice.gov/usao-ma/pr/united-states-attorneys-office-files-civil-forfeiture-action-recover-34-million",
+   "source_quote": "The United States Attorney's Office filed a civil forfeiture action to recover approximately 3,444,470 USDT (Tether), alleged to be proceeds of an online investment fraud scheme and money laundering scheme.",
+   "notes": "USD from the release headline. Seized in February and March 2025.",
+   "last_checked": "2026-12-08"
+  },
+  {
+   "id": "2026-03-dme-31",
+   "case_id": "2026-03-dme-31",
+   "case_name": "Department of Justice to Return $470,735 to Victims of Cryptocurrency Investment Scheme",
+   "district": "D. Me.",
+   "agency_lead": [
+    "FBI"
+   ],
+   "announcement_date": "2026-03-13",
+   "action": "return-announced",
+   "asset_types": [
+    "USDT"
+   ],
+   "amount_usd_as_announced": 470735,
+   "amount_native": "470,773 USDT seized",
+   "scam_types": [
+    "crypto-investment"
+   ],
+   "victims": "Two victims",
+   "remission_url": null,
+   "petition_deadline": null,
+   "source_url": "https://www.justice.gov/usao-me/pr/department-justice-return-470735-victims-cryptocurrency-investment-scheme",
+   "source_quote": "The Department of Justice will return about $470,735 to two Maine victims of a cryptocurrency investment scheme.",
+   "notes": "",
+   "last_checked": "2026-12-08"
+  },
+  {
+   "id": "2026-04-dconn-32",
+   "case_id": "2026-04-dconn-32",
+   "case_name": "U.S. Attorney's Office Recovers and Forfeits More Than $600K in Cryptocurrency from Fraud Scheme",
+   "district": "D. Conn.",
+   "agency_lead": [
+    "FBI"
+   ],
+   "announcement_date": "2026-04-01",
+   "action": "forfeiture-order",
+   "asset_types": [
+    "USDT"
+   ],
+   "amount_usd_as_announced": 600000,
+   "amount_native": "Approximately $600,000 worth of Tether",
+   "scam_types": [
+    "other"
+   ],
+   "victims": null,
+   "remission_url": null,
+   "petition_deadline": null,
+   "source_url": "https://www.justice.gov/usao-ct/pr/us-attorneys-office-recovers-and-forfeits-more-600k-cryptocurrency-fraud-scheme",
+   "source_quote": "The U.S. Attorney's Office has recovered and forfeited more than $600,000 in cryptocurrency associated with a fraud scheme.",
+   "notes": "Announced as \"more than $600,000\".",
+   "last_checked": "2026-12-08"
+  },
+  {
+   "id": "2026-07-ddc-33",
+   "case_id": "2026-07-ddc-33",
+   "case_name": "Investigations into Cryptocurrency Scams Result in Seizure of More Than $25 Million",
+   "district": "D.D.C.",
+   "agency_lead": [
+    "USSS"
+   ],
+   "announcement_date": "2026-07-21",
+   "action": "civil-forfeiture-complaint",
+   "asset_types": [
+    "other"
+   ],
+   "amount_usd_as_announced": 25000000,
+   "amount_native": "More than $25 million in cryptocurrency (five complaints)",
+   "scam_types": [
+    "romance",
+    "crypto-investment"
+   ],
+   "victims": "More than 200 victims of online romance schemes in one case",
+   "remission_url": null,
+   "petition_deadline": null,
+   "source_url": "https://www.justice.gov/usao-dc/pr/investigations-cryptocurrency-scams-result-seizure-more-25-million",
+   "source_quote": "On July 21, 2026, the U.S. Attorney's Office for the District of Columbia filed five civil forfeiture complaints in U.S. District Court seeking forfeiture of more than $25 million in cryptocurrency.",
+   "notes": "Five complaints announced together; recorded as one entry.",
+   "last_checked": "2026-12-08"
+  },
+  {
+   "id": "2026-07-dmass-34",
+   "case_id": "2026-07-dmass-34",
+   "case_name": "United States Attorney's Office Files Civil Forfeiture Action to Recover Crypto Involved in Online Fraud Scheme",
+   "district": "D. Mass.",
+   "agency_lead": [
+    "FBI"
+   ],
+   "announcement_date": "2026-07-31",
+   "action": "civil-forfeiture-complaint",
+   "asset_types": [
+    "USDT"
+   ],
+   "amount_usd_as_announced": 47000,
+   "amount_native": "47,461.73111 USDT",
+   "scam_types": [
+    "impersonation"
+   ],
+   "victims": "Four other victims of a similar scam identified",
+   "remission_url": null,
+   "petition_deadline": null,
+   "source_url": "https://www.justice.gov/usao-ma/pr/united-states-attorneys-office-files-civil-forfeiture-action-recover-crypto-involved",
+   "source_quote": "The cryptocurrency currently has an estimated value of approximately $47,000.",
+   "notes": "Victims were told to deposit funds into cryptocurrency ATMs.",
+   "last_checked": "2026-12-08"
+  },
+  {
+   "id": "2026-09-ddc-35",
+   "case_id": "2026-09-ddc-35",
+   "case_name": "Scam Center Strike Force Conducts Seizures of Chinese-Run Illicit Scammer Marketplace, and Restrains $52 Million in Laundered Funds",
+   "district": "D.D.C.",
+   "agency_lead": [
+    "FBI",
+    "USSS",
+    "HSI",
+    "IRS-CI",
+    "USPIS"
+   ],
+   "announcement_date": "2026-09-09",
+   "action": "seizure",
+   "asset_types": [
+    "other"
+   ],
+   "amount_usd_as_announced": 12000000,
+   "amount_native": "Two wallets holding approximately $12 million",
+   "scam_types": [
+    "scam-laundering"
+   ],
+   "victims": null,
+   "remission_url": null,
+   "petition_deadline": null,
+   "source_url": "https://www.justice.gov/usao-dc/pr/scam-center-strike-force-conducts-seizures-chinese-run-illicit-scammer-marketplace-and",
+   "source_quote": "The Scam Center Strike Force seized two cryptocurrency wallets that Xinbi used to collect payments for vendors, which collectively held approximately $12 million in funds.",
+   "notes": "Xinbi Guarantee marketplace. The same release reports $52 million restrained; restraints are shown separately.",
+   "last_checked": "2026-12-08"
+  },
+  {
+   "id": "2026-09-dmass-36",
+   "case_id": "2026-09-dmass-36",
+   "case_name": "United States Attorney's Office Files Civil Forfeiture Action to Recover Cryptocurrency Involved in an Account Takeover Scheme",
+   "district": "D. Mass.",
+   "agency_lead": [
+    "FBI"
+   ],
+   "announcement_date": "2026-09-28",
+   "action": "civil-forfeiture-complaint",
+   "asset_types": [
+    "USDT"
+   ],
+   "amount_usd_as_announced": 47000,
+   "amount_native": "110,270 USDT",
+   "scam_types": [
+    "account-takeover"
+   ],
+   "victims": "One victim",
+   "remission_url": null,
+   "petition_deadline": null,
+   "source_url": "https://www.justice.gov/usao-ma/pr/united-states-attorneys-office-files-civil-forfeiture-action-recover-cryptocurrency-0",
+   "source_quote": "The United States Attorney's Office filed a civil forfeiture action to recover 110,270 USDT (Tether).",
+   "notes": "The release gives an estimated value of approximately $47,000 for 110,270 USDT, which looks like an error in the release; recorded as announced.",
+   "last_checked": "2026-12-08"
+  },
+  {
+   "id": "2026-11-dmass-37",
+   "case_id": "2026-11-dmass-37",
+   "case_name": "United States Attorney's Office Files Civil Forfeiture Action to Recover Cryptocurrency Involved in Romance Fraud Schemes",
+   "district": "D. Mass.",
+   "agency_lead": [
+    "FBI"
+   ],
+   "announcement_date": "2026-11-09",
+   "action": "civil-forfeiture-complaint",
+   "asset_types": [
+    "USDT"
+   ],
+   "amount_usd_as_announced": 456602,
+   "amount_native": "456,602 USDT",
+   "scam_types": [
+    "romance"
+   ],
+   "victims": null,
+   "remission_url": null,
+   "petition_deadline": null,
+   "source_url": "https://www.justice.gov/usao-ma/pr/united-states-attorneys-office-files-civil-forfeiture-action-recover-cryptocurrency-1",
+   "source_quote": "The cryptocurrency currently has an estimated value of approximately $456,602.",
+   "notes": "Romance fraud on dating sites and Facebook.",
+   "last_checked": "2026-12-08"
+  },
+  {
+   "id": "2026-11-ndohio-38",
+   "case_id": "2026-11-ndohio-38",
+   "case_name": "Lake County Man Loses Nearly $200K in Cryptocurrency Investment Fraud Scam",
+   "district": "N.D. Ohio",
+   "agency_lead": [
+    "FBI"
+   ],
+   "announcement_date": "2026-11-13",
+   "action": "civil-forfeiture-complaint",
+   "asset_types": [
+    "USDC"
+   ],
+   "amount_usd_as_announced": 65028.09,
+   "amount_native": "65,028.09 USDC",
+   "scam_types": [
+    "crypto-investment"
+   ],
+   "victims": "One victim",
+   "remission_url": null,
+   "petition_deadline": null,
+   "source_url": "https://www.justice.gov/usao-ndoh/pr/lake-county-man-loses-nearly-200k-cryptocurrency-investment-fraud-scam",
+   "source_quote": "The complaint in forfeiture was filed Nov. 9, 2026, against a total of 65,028.09 USDC cryptocurrency, valued at approximately $65,028.09.",
+   "notes": "",
+   "last_checked": "2026-12-08"
+  },
+  {
+   "id": "2026-11-dconn-39",
+   "case_id": "2026-11-dconn-39",
+   "case_name": "U.S. Attorney's Office Recovers and Forfeits More Than $542,981 in Cryptocurrency from Fraud Scheme",
+   "district": "D. Conn.",
+   "agency_lead": [
+    "FBI"
+   ],
+   "announcement_date": "2026-11-16",
+   "action": "forfeiture-order",
+   "asset_types": [
+    "USDT"
+   ],
+   "amount_usd_as_announced": 542981,
+   "amount_native": "$542,981 worth of Tether",
+   "scam_types": [
+    "romance",
+    "crypto-investment"
+   ],
+   "victims": "One victim",
+   "remission_url": null,
+   "petition_deadline": null,
+   "source_url": "https://www.justice.gov/usao-ct/pr/us-attorneys-office-recovers-and-forfeits-more-542981-cryptocurrency-fraud-scheme",
+   "source_quote": "The U.S. Attorney's Office has recovered and forfeited more than $542,981 in cryptocurrency associated with a fraud scheme.",
+   "notes": "Announced as \"more than $542,981\".",
+   "last_checked": "2026-12-08"
+  },
+  {
+   "id": "2026-11-ndny-40",
+   "case_id": "2026-11-ndny-40",
+   "case_name": "The Government Successfully Forfeited Over $670,000 in Cryptocurrency Linked to an Online Investment Scam",
+   "district": "N.D.N.Y.",
+   "agency_lead": [
+    "FBI"
+   ],
+   "announcement_date": "2026-11-25",
+   "action": "forfeiture-order",
+   "asset_types": [
+    "other"
+   ],
+   "amount_usd_as_announced": 674469.58,
+   "amount_native": "$674,469.58 worth of cryptocurrency",
+   "scam_types": [
+    "crypto-investment"
+   ],
+   "victims": "Multiple victims",
+   "remission_url": null,
+   "petition_deadline": null,
+   "source_url": "https://www.justice.gov/usao-ndny/pr/government-successfully-forfeited-over-670000-cryptocurrency-linked-online-investment",
+   "source_quote": "The court issued an order November 16, 2026, forfeiting $674,469.58 worth of cryptocurrency seized by the FBI.",
+   "notes": "Pig-butchering scheme.",
+   "last_checked": "2026-12-08"
+  }
+ ],
+ "strike_force_totals": [
+  {
+   "date": "2026-02-26",
+   "figure": 580000000,
+   "wording": "more than $580 million",
+   "measure": "frozen, seized and forfeited",
+   "source_url": "https://www.justice.gov/usao-dc/pr/dc-scam-center-strike-force-seizures-cryptocurrency-chinese-transnational-criminals-tops"
+  },
+  {
+   "date": "2026-04-23",
+   "figure": 701962392.15,
+   "wording": "$701,962,392.15",
+   "measure": "restrained",
+   "source_url": "https://www.justice.gov/usao-dc/pr/scam-center-strike-force-takes-major-actions-against-southeast-asian-scam-centers"
+  },
+  {
+   "date": "2026-07-21",
+   "figure": 800000000,
+   "wording": "more than $800 million",
+   "measure": "recovered",
+   "source_url": "https://www.justice.gov/usao-dc/pr/investigations-cryptocurrency-scams-result-seizure-more-25-million"
+  },
+  {
+   "date": "2026-09-09",
+   "figure": 938000000,
+   "wording": "approximately $938 million",
+   "measure": "restrained",
+   "source_url": "https://www.justice.gov/usao-dc/pr/scam-center-strike-force-conducts-seizures-chinese-run-illicit-scammer-marketplace-and"
+  },
+  {
+   "date": "2026-10-27",
+   "figure": 1006460156.82,
+   "wording": "$1,006,460,156.82",
+   "measure": "restrained",
+   "source_url": "https://www.justice.gov/usao-dc/pr/scam-center-strike-force-expands-reach-target-global-crime-syndicates-charges-scammers"
+  }
+ ],
+ "ic3_crypto_losses": [
+  {
+   "year": 2024,
+   "crypto_losses_usd": 9322335911,
+   "source": "FBI IC3 2024 Internet Crime Report, page 38",
+   "source_url": "https://www.ic3.gov/AnnualReport/Reports/2024_IC3Report.pdf"
+  },
+  {
+   "year": 2025,
+   "crypto_losses_usd": 11366000000,
+   "source": "FBI IC3 2025 Internet Crime Report, page 52 ($11.366 billion)",
+   "source_url": "https://www.ic3.gov/AnnualReport/Reports/2025_IC3Report.pdf"
+  }
+ ]
+}
