@@ -1,7 +1,7 @@
 """Shared page shell for the free tools.
 
 Trust rule from the briefs: no sales elements on tool pages. No consultation
-buttons, no chat widget, no newsletter. One footer credit to Level Plain Pro.
+buttons, no newsletter. (Live chat and a "Start your case now" button were added at the owner's request.) One footer credit to Level Plain Pro.
 All links are internal to levelplainpro.com; official sources are cited as text.
 """
 import html, json, os
@@ -63,6 +63,11 @@ def page(*, path, title, description, body, schema=(), current=None, scripts=(),
 <footer class="tool-foot">
   A free public resource from <a href="/">Level Plain Pro</a>. Independent of every agency and programme listed. Not legal, tax or financial advice.
 </footer>
-{js}</body>
+{js}  <!--Start of Tawk.to Script: loads on first interaction or after 10s, so it does not slow the first paint-->
+  <script>
+  (function(){{var done=false;function load(){{if(done)return;done=true;window.Tawk_API=window.Tawk_API||{{}};window.Tawk_LoadStart=new Date();var s=document.createElement("script");s.async=true;s.src="https://embed.tawk.to/6a4f9c6d8926201d475f4a6f/1jt3fm33r";s.charset="UTF-8";s.setAttribute("crossorigin","*");document.head.appendChild(s);}}["scroll","pointerdown","keydown","touchstart"].forEach(function(e){{window.addEventListener(e,load,{{once:true,passive:true}});}});setTimeout(load,10000);}})();
+  </script>
+  <!--End of Tawk.to Script-->
+</body>
 </html>
 '''
