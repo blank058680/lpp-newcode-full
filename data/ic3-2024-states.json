@@ -1,0 +1,426 @@
+{
+ "source": "IC3",
+ "year": 2024,
+ "title": "FBI Internet Crime Complaint Center, 2024 Internet Crime Report",
+ "url": "https://www.ic3.gov/AnnualReport/Reports/2024_IC3Report.pdf",
+ "pages": {
+  "complaints": 20,
+  "losses": 21,
+  "complaints_per_100k": 22,
+  "losses_per_100k": 23
+ },
+ "notes": [
+  "Per-100K figures are published by the FBI, based on 2024 Census population estimates.",
+  "New Hampshire complaints per 100K (166.1, rank 29) entered by hand: the name is split across two lines in the PDF."
+ ],
+ "states": [
+  {
+   "state": "AK",
+   "state_name": "Alaska",
+   "complaints": 6770.0,
+   "losses": 26296803.0,
+   "complaints_per_100k": 914.7,
+   "losses_per_100k": 3552983.0
+  },
+  {
+   "state": "AL",
+   "state_name": "Alabama",
+   "complaints": 7840.0,
+   "losses": 103771880.0,
+   "complaints_per_100k": 152.0,
+   "losses_per_100k": 2011980.0
+  },
+  {
+   "state": "AR",
+   "state_name": "Arkansas",
+   "complaints": 4240.0,
+   "losses": 51714039.0,
+   "complaints_per_100k": 137.3,
+   "losses_per_100k": 1674485.0
+  },
+  {
+   "state": "AZ",
+   "state_name": "Arizona",
+   "complaints": 20101.0,
+   "losses": 392441717.0,
+   "complaints_per_100k": 265.1,
+   "losses_per_100k": 5175704.0
+  },
+  {
+   "state": "CA",
+   "state_name": "California",
+   "complaints": 96265.0,
+   "losses": 2539041635.0,
+   "complaints_per_100k": 244.1,
+   "losses_per_100k": 6439159.0
+  },
+  {
+   "state": "CO",
+   "state_name": "Colorado",
+   "complaints": 14848.0,
+   "losses": 243517403.0,
+   "complaints_per_100k": 249.2,
+   "losses_per_100k": 4087582.0
+  },
+  {
+   "state": "CT",
+   "state_name": "Connecticut",
+   "complaints": 5695.0,
+   "losses": 143884002.0,
+   "complaints_per_100k": 155.0,
+   "losses_per_100k": 3915137.0
+  },
+  {
+   "state": "DC",
+   "state_name": "District of Columbia",
+   "complaints": 3856.0,
+   "losses": 291531458.0,
+   "complaints_per_100k": 549.1,
+   "losses_per_100k": 41513914.0
+  },
+  {
+   "state": "DE",
+   "state_name": "Delaware",
+   "complaints": 2806.0,
+   "losses": 37611598.0,
+   "complaints_per_100k": 266.8,
+   "losses_per_100k": 3575529.0
+  },
+  {
+   "state": "FL",
+   "state_name": "Florida",
+   "complaints": 52191.0,
+   "losses": 1071909632.0,
+   "complaints_per_100k": 223.3,
+   "losses_per_100k": 4586256.0
+  },
+  {
+   "state": "GA",
+   "state_name": "Georgia",
+   "complaints": 19797.0,
+   "losses": 420454472.0,
+   "complaints_per_100k": 177.1,
+   "losses_per_100k": 3760478.0
+  },
+  {
+   "state": "HI",
+   "state_name": "Hawaii",
+   "complaints": 2603.0,
+   "losses": 55180901.0,
+   "complaints_per_100k": 180.0,
+   "losses_per_100k": 3815721.0
+  },
+  {
+   "state": "IA",
+   "state_name": "Iowa",
+   "complaints": 7193.0,
+   "losses": 72860333.0,
+   "complaints_per_100k": 221.9,
+   "losses_per_100k": 2247743.0
+  },
+  {
+   "state": "ID",
+   "state_name": "Idaho",
+   "complaints": 3081.0,
+   "losses": 63035342.0,
+   "complaints_per_100k": 153.9,
+   "losses_per_100k": 3149218.0
+  },
+  {
+   "state": "IL",
+   "state_name": "Illinois",
+   "complaints": 25446.0,
+   "losses": 479054271.0,
+   "complaints_per_100k": 200.2,
+   "losses_per_100k": 3769066.0
+  },
+  {
+   "state": "IN",
+   "state_name": "Indiana",
+   "complaints": 23659.0,
+   "losses": 125093323.0,
+   "complaints_per_100k": 341.7,
+   "losses_per_100k": 1806591.0
+  },
+  {
+   "state": "KS",
+   "state_name": "Kansas",
+   "complaints": 4797.0,
+   "losses": 80300908.0,
+   "complaints_per_100k": 161.5,
+   "losses_per_100k": 2703183.0
+  },
+  {
+   "state": "KY",
+   "state_name": "Kentucky",
+   "complaints": 6165.0,
+   "losses": 73919940.0,
+   "complaints_per_100k": 134.4,
+   "losses_per_100k": 1611028.0
+  },
+  {
+   "state": "LA",
+   "state_name": "Louisiana",
+   "complaints": 6455.0,
+   "losses": 87411457.0,
+   "complaints_per_100k": 140.4,
+   "losses_per_100k": 1901183.0
+  },
+  {
+   "state": "MA",
+   "state_name": "Massachusetts",
+   "complaints": 14254.0,
+   "losses": 338872378.0,
+   "complaints_per_100k": 199.7,
+   "losses_per_100k": 4748658.0
+  },
+  {
+   "state": "MD",
+   "state_name": "Maryland",
+   "complaints": 14996.0,
+   "losses": 238976904.0,
+   "complaints_per_100k": 239.4,
+   "losses_per_100k": 3815560.0
+  },
+  {
+   "state": "ME",
+   "state_name": "Maine",
+   "complaints": 2137.0,
+   "losses": 31455797.0,
+   "complaints_per_100k": 152.1,
+   "losses_per_100k": 2238828.0
+  },
+  {
+   "state": "MI",
+   "state_name": "Michigan",
+   "complaints": 16302.0,
+   "losses": 241737979.0,
+   "complaints_per_100k": 160.8,
+   "losses_per_100k": 2383896.0
+  },
+  {
+   "state": "MN",
+   "state_name": "Minnesota",
+   "complaints": 9264.0,
+   "losses": 203352530.0,
+   "complaints_per_100k": 159.9,
+   "losses_per_100k": 3510223.0
+  },
+  {
+   "state": "MO",
+   "state_name": "Missouri",
+   "complaints": 10028.0,
+   "losses": 183751987.0,
+   "complaints_per_100k": 160.6,
+   "losses_per_100k": 2942166.0
+  },
+  {
+   "state": "MS",
+   "state_name": "Mississippi",
+   "complaints": 3068.0,
+   "losses": 65613936.0,
+   "complaints_per_100k": 104.2,
+   "losses_per_100k": 2229457.0
+  },
+  {
+   "state": "MT",
+   "state_name": "Montana",
+   "complaints": 1854.0,
+   "losses": 31603407.0,
+   "complaints_per_100k": 163.0,
+   "losses_per_100k": 2778974.0
+  },
+  {
+   "state": "NC",
+   "state_name": "North Carolina",
+   "complaints": 22021.0,
+   "losses": 324287947.0,
+   "complaints_per_100k": 199.4,
+   "losses_per_100k": 2935789.0
+  },
+  {
+   "state": "ND",
+   "state_name": "North Dakota",
+   "complaints": 885.0,
+   "losses": 21831953.0,
+   "complaints_per_100k": 111.1,
+   "losses_per_100k": 2740752.0
+  },
+  {
+   "state": "NE",
+   "state_name": "Nebraska",
+   "complaints": 2603.0,
+   "losses": 46730894.0,
+   "complaints_per_100k": 129.8,
+   "losses_per_100k": 2330178.0
+  },
+  {
+   "state": "NH",
+   "state_name": "New Hampshire",
+   "complaints": 2340.0,
+   "losses": 52811455.0,
+   "complaints_per_100k": 166.1,
+   "losses_per_100k": 3748066.0
+  },
+  {
+   "state": "NJ",
+   "state_name": "New Jersey",
+   "complaints": 15701.0,
+   "losses": 434856424.0,
+   "complaints_per_100k": 165.3,
+   "losses_per_100k": 4577026.0
+  },
+  {
+   "state": "NM",
+   "state_name": "New Mexico",
+   "complaints": 3884.0,
+   "losses": 76621670.0,
+   "complaints_per_100k": 182.3,
+   "losses_per_100k": 3596829.0
+  },
+  {
+   "state": "NV",
+   "state_name": "Nevada",
+   "complaints": 10716.0,
+   "losses": 268769310.0,
+   "complaints_per_100k": 328.0,
+   "losses_per_100k": 8225617.0
+  },
+  {
+   "state": "NY",
+   "state_name": "New York",
+   "complaints": 36468.0,
+   "losses": 903975003.0,
+   "complaints_per_100k": 183.6,
+   "losses_per_100k": 4550077.0
+  },
+  {
+   "state": "OH",
+   "state_name": "Ohio",
+   "complaints": 24915.0,
+   "losses": 278038028.0,
+   "complaints_per_100k": 209.7,
+   "losses_per_100k": 2339737.0
+  },
+  {
+   "state": "OK",
+   "state_name": "Oklahoma",
+   "complaints": 7479.0,
+   "losses": 113724886.0,
+   "complaints_per_100k": 182.6,
+   "losses_per_100k": 2776898.0
+  },
+  {
+   "state": "OR",
+   "state_name": "Oregon",
+   "complaints": 9011.0,
+   "losses": 144160344.0,
+   "complaints_per_100k": 210.9,
+   "losses_per_100k": 3374247.0
+  },
+  {
+   "state": "PA",
+   "state_name": "Pennsylvania",
+   "complaints": 27838.0,
+   "losses": 400082312.0,
+   "complaints_per_100k": 212.8,
+   "losses_per_100k": 3059025.0
+  },
+  {
+   "state": "RI",
+   "state_name": "Rhode Island",
+   "complaints": 1642.0,
+   "losses": 23597036.0,
+   "complaints_per_100k": 147.6,
+   "losses_per_100k": 2121448.0
+  },
+  {
+   "state": "SC",
+   "state_name": "South Carolina",
+   "complaints": 9661.0,
+   "losses": 146468765.0,
+   "complaints_per_100k": 176.3,
+   "losses_per_100k": 2673358.0
+  },
+  {
+   "state": "SD",
+   "state_name": "South Dakota",
+   "complaints": 1298.0,
+   "losses": 24957446.0,
+   "complaints_per_100k": 140.4,
+   "losses_per_100k": 2699068.0
+  },
+  {
+   "state": "TN",
+   "state_name": "Tennessee",
+   "complaints": 11411.0,
+   "losses": 190271310.0,
+   "complaints_per_100k": 157.9,
+   "losses_per_100k": 2632511.0
+  },
+  {
+   "state": "TX",
+   "state_name": "Texas",
+   "complaints": 62347.0,
+   "losses": 1351598183.0,
+   "complaints_per_100k": 199.3,
+   "losses_per_100k": 4319470.0
+  },
+  {
+   "state": "UT",
+   "state_name": "Utah",
+   "complaints": 6877.0,
+   "losses": 129414310.0,
+   "complaints_per_100k": 196.3,
+   "losses_per_100k": 3693739.0
+  },
+  {
+   "state": "VA",
+   "state_name": "Virginia",
+   "complaints": 17466.0,
+   "losses": 317406595.0,
+   "complaints_per_100k": 198.2,
+   "losses_per_100k": 3602310.0
+  },
+  {
+   "state": "VT",
+   "state_name": "Vermont",
+   "complaints": 937.0,
+   "losses": 11285112.0,
+   "complaints_per_100k": 144.5,
+   "losses_per_100k": 1740206.0
+  },
+  {
+   "state": "WA",
+   "state_name": "Washington",
+   "complaints": 18009.0,
+   "losses": 368203209.0,
+   "complaints_per_100k": 226.3,
+   "losses_per_100k": 4626726.0
+  },
+  {
+   "state": "WI",
+   "state_name": "Wisconsin",
+   "complaints": 9619.0,
+   "losses": 169942495.0,
+   "complaints_per_100k": 161.4,
+   "losses_per_100k": 2850918.0
+  },
+  {
+   "state": "WV",
+   "state_name": "West Virginia",
+   "complaints": 2594.0,
+   "losses": 24196661.0,
+   "complaints_per_100k": 146.6,
+   "losses_per_100k": 1367059.0
+  },
+  {
+   "state": "WY",
+   "state_name": "Wyoming",
+   "complaints": 1377.0,
+   "losses": 43502744.0,
+   "complaints_per_100k": 234.3,
+   "losses_per_100k": 7403235.0
+  }
+ ]
+}

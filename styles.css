@@ -1099,3 +1099,29 @@ button.lp-chip { cursor: pointer; }
 .tax-table th { font-size: 12.5px; color: var(--muted); font-weight: 500; }
 .tax-table small { color: var(--muted); }
 .tax-form[hidden], .tax-result[hidden] { display: none; }
+
+/* Fraud losses by state */
+.map-controls { grid-template-columns: 1fr 1fr; }
+.tile-map { margin: 18px 0 0; }
+.tile-map svg { width: 100%; max-width: 760px; height: auto; display: block; margin-inline: auto; }
+.tile-map a text { font: 600 13px var(--sans); pointer-events: none; }
+.tile-map a:hover rect, .tile-map a:focus rect { stroke: var(--ink); stroke-width: 2.5; }
+.map-legend { display: flex; justify-content: center; gap: 4px; flex-wrap: wrap; margin-top: 10px; font-size: 12px; color: var(--muted); }
+.map-legend span { display: inline-flex; align-items: center; gap: 6px; }
+.map-legend i { width: 28px; height: 12px; border-radius: 4px; display: inline-block; }
+.rank-table { width: 100%; border-collapse: collapse; font-size: 14px; margin-top: 18px; min-width: 520px; }
+.rank-table caption { text-align: left; font-size: 12.5px; color: var(--muted); padding-bottom: 8px; }
+.rank-table th, .rank-table td { text-align: left; padding: 10px; border-bottom: 1px solid var(--line); }
+.rank-table th { font-size: 12.5px; color: var(--muted); font-weight: 500; }
+.rank-table td:nth-child(3), .rank-table td:nth-child(4) { font-variant-numeric: tabular-nums; }
+.rank-table a { color: var(--ink); text-decoration: underline; text-underline-offset: 3px; }
+.lowflag { font-size: 11px; padding: 2px 7px; border-radius: 999px; background: var(--sky); margin-left: 6px; }
+.stat-tiles { display: grid; grid-template-columns: repeat(3, minmax(0, 1fr)); gap: 10px; margin-top: 24px; }
+.stat-tile { background: var(--card); border-radius: 18px; box-shadow: inset 0 0 0 1px var(--line); padding: 16px 18px; display: grid; gap: 4px; }
+.stat-tile small { font-size: 12.5px; color: var(--muted); }
+.stat-tile b { font-family: var(--serif); font-weight: 400; font-size: 32px; line-height: 1.05; }
+.stat-tile span { font-size: 13px; }
+.stat-tile em { font-style: normal; font-size: 11.5px; color: var(--muted); }
+@media (max-width: 860px) { .stat-tiles { grid-template-columns: 1fr 1fr; } .map-controls { grid-template-columns: 1fr; } }
+@media (max-width: 480px) { .stat-tiles { grid-template-columns: 1fr; } }
+.tile-map a, .tile-map a text { text-decoration: none; }
