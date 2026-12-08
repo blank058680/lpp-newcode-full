@@ -430,7 +430,7 @@ section[style*="--bg-2"] {
 .newsletter input::placeholder { color: var(--muted); }
 .newsletter button { background: var(--ink); color: var(--bg); border: 0; height: 36px; padding: 0 16px; font-weight: 500; font-size: 12.5px; border-radius: 999px; transition: background .2s; }
 .newsletter button:hover { background: var(--accent); }
-.footer-col h4 { font-size: 11.5px; font-weight: 500; color: var(--muted); margin-bottom: 12px; letter-spacing: 0; text-transform: none; }
+.footer-col h4, .footer-col .footer-h { font-size: 11.5px; font-weight: 500; color: var(--muted); margin-bottom: 12px; letter-spacing: 0; text-transform: none; }
 .footer-col ul { list-style: none; padding: 0; margin: 0; display: grid; gap: 4px; }
 .footer-col a { display: inline-block; font-size: 13px; padding: 3px 0; transition: opacity .2s, transform .2s; }
 .footer-col a:hover { opacity: .6; transform: translateX(2px); }
@@ -686,7 +686,7 @@ button.lp-chip { cursor: pointer; }
 .lp-feat-art { position: relative; width: 170px; height: 120px; display: grid; place-items: center; }
 .lp-feat-art svg { transition: transform .6s var(--ease); }
 .lp-feat:hover .lp-feat-art svg { transform: translateY(-6px) rotate(-4deg) scale(1.04); }
-.lp-feat h3 { font-family: var(--sans); font-size: 15px; font-weight: 600; letter-spacing: 0; }
+.lp-feat h3, .lp-feat .lp-feat-t { font-family: var(--sans); font-size: 15px; font-weight: 600; letter-spacing: 0; }
 .lp-feat p { font-size: 13px; color: var(--muted); max-width: 32ch; }
 .lp-tag { position: absolute; font-size: 10px; font-weight: 500; padding: 3px 9px; border-radius: 99px; background: var(--card); box-shadow: var(--shadow-md); white-space: nowrap; animation: lp-bob 4s ease-in-out infinite; }
 .lp-tag:nth-of-type(2) { animation-delay: -2s; }
