@@ -1,0 +1,480 @@
+{
+  "dataset": "US government compensation programmes for fraud victims",
+  "last_updated": "2026-12-08",
+  "doj_list_updated": "2026-09-29",
+  "doj_list_source": "https://www.justice.gov/criminal/criminal-mnf/remission",
+  "excluded": [
+    {
+      "case_name": "Backpage",
+      "reason": "Compensates victims of human trafficking, not fraud. Listed on the DOJ Large Remission Matters page."
+    }
+  ],
+  "programmes": [
+    {
+      "id": "airbit-club",
+      "case_name": "AirBit Club",
+      "agency": "DOJ",
+      "programme_type": "remission",
+      "scam_types": [
+        "crypto-investment",
+        "mlm"
+      ],
+      "payment_methods": [
+        "other"
+      ],
+      "status": "open",
+      "filing_deadline": "2026-12-11",
+      "deadline_note": "The administrator's site says the deadline was extended to 11 December 2026.",
+      "amount_available": null,
+      "amount_returned": null,
+      "currency": "USD",
+      "who_qualifies": "People who lost money in the AirBit Club investment fraud. Beginning around 2015, victims were persuaded to buy memberships on false promises of guaranteed daily returns. The administrator reviews and verifies each petition; the DOJ makes the final decision.",
+      "documents_needed": [
+        "Not published"
+      ],
+      "non_us_victims_eligible": "not-published",
+      "administrator_name": "RCB Fund Services, LLC",
+      "official_site": "airbitvictimfund.com",
+      "official_phone": null,
+      "named_on_gov_url": "https://www.justice.gov/criminal/criminal-mnf/remission",
+      "source_urls": [
+        "https://www.justice.gov/criminal/criminal-mnf/remission",
+        "https://airbitvictimfund.com/"
+      ],
+      "first_listed": "2026-12-08",
+      "last_checked": "2026-12-08",
+      "checked_by": "LPP"
+    },
+    {
+      "id": "western-union-phase-3",
+      "case_name": "Western Union (Phase 3)",
+      "agency": "DOJ",
+      "programme_type": "remission",
+      "scam_types": [
+        "other"
+      ],
+      "payment_methods": [
+        "money-transfer"
+      ],
+      "status": "open",
+      "filing_deadline": "2026-12-31",
+      "deadline_note": "Petitions must be postmarked or submitted online by 31 December 2026, per the DOJ's 7 October 2026 announcement. Some pages on the official site still show an older 19 August 2026 date.",
+      "amount_available": null,
+      "amount_returned": null,
+      "currency": "USD",
+      "who_qualifies": "People who were tricked into sending money to scammers through Western Union between 1 January 2004 and 9 March 2020. This is the third and final phase. If you filed in Phase 1 or 2, you can only claim transactions you did not submit before.",
+      "documents_needed": [
+        "Not published"
+      ],
+      "non_us_victims_eligible": "not-published",
+      "administrator_name": "Verita Global LLC (formerly Gilardi & Co. LLC)",
+      "official_site": "westernunionremissionphase3.com",
+      "official_phone": "833-419-4677",
+      "named_on_gov_url": "https://www.justice.gov/criminal/criminal-mnf/remission",
+      "source_urls": [
+        "https://www.justice.gov/criminal/criminal-mnf/remission",
+        "https://www.justice.gov/opa/pr/department-justice-announces-phase-three-compensation-process-western-union-fraud-victims"
+      ],
+      "first_listed": "2026-12-08",
+      "last_checked": "2026-12-08",
+      "checked_by": "LPP"
+    },
+    {
+      "id": "onecoin",
+      "case_name": "OneCoin",
+      "agency": "DOJ",
+      "programme_type": "remission",
+      "scam_types": [
+        "crypto-investment",
+        "mlm"
+      ],
+      "payment_methods": [
+        "other"
+      ],
+      "status": "closed",
+      "filing_deadline": "2026-06-30",
+      "deadline_note": "The DOJ's 13 April 2026 announcement set the petition deadline at 30 June 2026.",
+      "amount_available": null,
+      "amount_returned": null,
+      "currency": "USD",
+      "who_qualifies": "People who bought the fraudulent OneCoin cryptocurrency between 2014 and 2019. The petition window has closed.",
+      "documents_needed": [
+        "Not published"
+      ],
+      "non_us_victims_eligible": "not-published",
+      "administrator_name": "Kroll Settlement Administration LLC",
+      "official_site": "onecoinremission.com",
+      "official_phone": "1-833-421-9748",
+      "named_on_gov_url": "https://www.justice.gov/criminal/criminal-mnf/remission",
+      "source_urls": [
+        "https://www.justice.gov/opa/pr/justice-department-announces-compensation-process-onecoin-fraud-victims-funds-recovered"
+      ],
+      "first_listed": "2026-12-08",
+      "last_checked": "2026-12-08",
+      "checked_by": "LPP"
+    },
+    {
+      "id": "cleu",
+      "case_name": "China Liberal Education Holdings (CLEU)",
+      "agency": "DOJ",
+      "programme_type": "remission",
+      "scam_types": [
+        "securities"
+      ],
+      "payment_methods": [
+        "other"
+      ],
+      "status": "unconfirmed",
+      "filing_deadline": null,
+      "deadline_note": "Not published on an official page we could access. A law firm's notice reports a deadline of 15 June 2026, which would mean petitions have closed. Check the official site.",
+      "amount_available": "Over $200 million in assets civilly forfeited (DOJ, 3 February 2026)",
+      "amount_returned": null,
+      "currency": "USD",
+      "who_qualifies": "Victims who lost money in the alleged CLEU \"pump-and-dump\" investment scheme, in which seven people were charged. Victims who already gave their details to the FBI or the US Attorney's Office are contacted by the administrator.",
+      "documents_needed": [
+        "Not published"
+      ],
+      "non_us_victims_eligible": "not-published",
+      "administrator_name": "Kroll Settlement Administration",
+      "official_site": "cleuremissionfund.com",
+      "official_phone": null,
+      "named_on_gov_url": "https://www.justice.gov/criminal/criminal-mnf/remission",
+      "source_urls": [
+        "https://www.justice.gov/opa/pr/us-department-justice-announces-compensation-process-victims-chinese-liberal-education"
+      ],
+      "first_listed": "2026-12-08",
+      "last_checked": "2026-12-08",
+      "checked_by": "LPP"
+    },
+    {
+      "id": "kolfage",
+      "case_name": "Kolfage (We Build the Wall)",
+      "agency": "DOJ",
+      "programme_type": "remission",
+      "scam_types": [
+        "other"
+      ],
+      "payment_methods": [
+        "other"
+      ],
+      "status": "unconfirmed",
+      "filing_deadline": null,
+      "deadline_note": "Not published on an official page we could access.",
+      "amount_available": null,
+      "amount_returned": null,
+      "currency": "USD",
+      "who_qualifies": "Not published in plain terms. The case is United States v. Kolfage, et al. (S.D.N.Y.), which concerned donations to the \"We Build the Wall\" campaign. Check the official site.",
+      "documents_needed": [
+        "Not published"
+      ],
+      "non_us_victims_eligible": "not-published",
+      "administrator_name": "Rust Consulting, Inc.",
+      "official_site": "kolfageremissionfund.com",
+      "official_phone": null,
+      "named_on_gov_url": "https://www.justice.gov/criminal/criminal-mnf/remission",
+      "source_urls": [
+        "https://www.justice.gov/criminal/criminal-mnf/remission",
+        "https://www.justice.gov/usao-sdny/united-states-v-kolfage-et-al"
+      ],
+      "first_listed": "2026-12-08",
+      "last_checked": "2026-12-08",
+      "checked_by": "LPP"
+    },
+    {
+      "id": "tsui",
+      "case_name": "Tsui (fabricated allergy tests)",
+      "agency": "DOJ",
+      "programme_type": "remission",
+      "scam_types": [
+        "other"
+      ],
+      "payment_methods": [
+        "other"
+      ],
+      "status": "unconfirmed",
+      "filing_deadline": null,
+      "deadline_note": "Not published. The US Attorney's Office says communication from the administrator to victims is forthcoming.",
+      "amount_available": "$4,165,884.70 ordered forfeited (sentencing, 17 September 2024)",
+      "amount_returned": null,
+      "currency": "USD",
+      "who_qualifies": "Customers who bought fabricated allergy and sensitivity tests sold by Kyle Tsui (about $5.9 million in sales).",
+      "documents_needed": [
+        "Not published"
+      ],
+      "non_us_victims_eligible": "not-published",
+      "administrator_name": "Rust Consulting, Inc.",
+      "official_site": "tsuiremissionfund.com",
+      "official_phone": null,
+      "named_on_gov_url": "https://www.justice.gov/criminal/criminal-mnf/remission",
+      "source_urls": [
+        "https://www.justice.gov/usao-sdny/united-states-v-kyle-tsui-20cr47-kmk"
+      ],
+      "first_listed": "2026-12-08",
+      "last_checked": "2026-12-08",
+      "checked_by": "LPP"
+    },
+    {
+      "id": "bc-group",
+      "case_name": "BC Group (One Tether Address Containing 3,400,000)",
+      "agency": "DOJ",
+      "programme_type": "remission",
+      "scam_types": [
+        "crypto-investment"
+      ],
+      "payment_methods": [
+        "crypto"
+      ],
+      "status": "unconfirmed",
+      "filing_deadline": null,
+      "deadline_note": "Not published. There is no official website for this matter.",
+      "amount_available": null,
+      "amount_returned": null,
+      "currency": "USD",
+      "who_qualifies": "Not published. The case is United States v. One Tether Address Containing 3,400,000, et al., 3:24-cv-01463 (N.D. Cal.). Known victims are contacted by the administrator.",
+      "documents_needed": [
+        "Not published"
+      ],
+      "non_us_victims_eligible": "not-published",
+      "administrator_name": "Kroll Settlement Administration",
+      "official_site": null,
+      "official_phone": null,
+      "named_on_gov_url": "https://www.justice.gov/criminal/criminal-mnf/remission",
+      "source_urls": [
+        "https://www.justice.gov/criminal/criminal-mnf/remission"
+      ],
+      "first_listed": "2026-12-08",
+      "last_checked": "2026-12-08",
+      "checked_by": "LPP"
+    },
+    {
+      "id": "knox",
+      "case_name": "Knox (United States v. Roger Knox, et al.)",
+      "agency": "DOJ",
+      "programme_type": "remission",
+      "scam_types": [
+        "securities"
+      ],
+      "payment_methods": [
+        "other"
+      ],
+      "status": "unconfirmed",
+      "filing_deadline": null,
+      "deadline_note": "Not published. There is no official website for this matter.",
+      "amount_available": null,
+      "amount_returned": null,
+      "currency": "USD",
+      "who_qualifies": "Not published. Known victims are contacted by the administrator.",
+      "documents_needed": [
+        "Not published"
+      ],
+      "non_us_victims_eligible": "not-published",
+      "administrator_name": "Rust Consulting, Inc.",
+      "official_site": null,
+      "official_phone": null,
+      "named_on_gov_url": "https://www.justice.gov/criminal/criminal-mnf/remission",
+      "source_urls": [
+        "https://www.justice.gov/criminal/criminal-mnf/remission"
+      ],
+      "first_listed": "2026-12-08",
+      "last_checked": "2026-12-08",
+      "checked_by": "LPP"
+    },
+    {
+      "id": "ayudando-guardians",
+      "case_name": "Ayudando Guardians",
+      "agency": "DOJ",
+      "programme_type": "remission",
+      "scam_types": [
+        "other"
+      ],
+      "payment_methods": [
+        "other"
+      ],
+      "status": "unconfirmed",
+      "filing_deadline": null,
+      "deadline_note": "Not published. There is no official website for this matter.",
+      "amount_available": null,
+      "amount_returned": null,
+      "currency": "USD",
+      "who_qualifies": "Not published. Known victims are contacted by the administrator.",
+      "documents_needed": [
+        "Not published"
+      ],
+      "non_us_victims_eligible": "not-published",
+      "administrator_name": "Verita Global",
+      "official_site": null,
+      "official_phone": null,
+      "named_on_gov_url": "https://www.justice.gov/criminal/criminal-mnf/remission",
+      "source_urls": [
+        "https://www.justice.gov/criminal/criminal-mnf/remission"
+      ],
+      "first_listed": "2026-12-08",
+      "last_checked": "2026-12-08",
+      "checked_by": "LPP"
+    },
+    {
+      "id": "pmmco",
+      "case_name": "Personal Money Management Company (PMMCO)",
+      "agency": "DOJ",
+      "programme_type": "remission",
+      "scam_types": [
+        "other"
+      ],
+      "payment_methods": [
+        "other"
+      ],
+      "status": "unconfirmed",
+      "filing_deadline": null,
+      "deadline_note": "Not published. There is no official website for this matter.",
+      "amount_available": null,
+      "amount_returned": null,
+      "currency": "USD",
+      "who_qualifies": "Not published. Known victims are contacted by the administrator.",
+      "documents_needed": [
+        "Not published"
+      ],
+      "non_us_victims_eligible": "not-published",
+      "administrator_name": "Kroll Settlement Administration",
+      "official_site": null,
+      "official_phone": null,
+      "named_on_gov_url": "https://www.justice.gov/criminal/criminal-mnf/remission",
+      "source_urls": [
+        "https://www.justice.gov/criminal/criminal-mnf/remission"
+      ],
+      "first_listed": "2026-12-08",
+      "last_checked": "2026-12-08",
+      "checked_by": "LPP"
+    },
+    {
+      "id": "sterling",
+      "case_name": "Sterling",
+      "agency": "DOJ",
+      "programme_type": "remission",
+      "scam_types": [
+        "other"
+      ],
+      "payment_methods": [
+        "other"
+      ],
+      "status": "unconfirmed",
+      "filing_deadline": null,
+      "deadline_note": "Not published on an official page we could access.",
+      "amount_available": null,
+      "amount_returned": null,
+      "currency": "USD",
+      "who_qualifies": "Not published on the DOJ page. Check the official site.",
+      "documents_needed": [
+        "Not published"
+      ],
+      "non_us_victims_eligible": "not-published",
+      "administrator_name": "Kroll Settlement Administration",
+      "official_site": "sterlingcurrencyremission.com",
+      "official_phone": null,
+      "named_on_gov_url": "https://www.justice.gov/criminal/criminal-mnf/remission",
+      "source_urls": [
+        "https://www.justice.gov/criminal/criminal-mnf/remission"
+      ],
+      "first_listed": "2026-12-08",
+      "last_checked": "2026-12-08",
+      "checked_by": "LPP"
+    },
+    {
+      "id": "centra-tech",
+      "case_name": "Centra Tech",
+      "agency": "DOJ",
+      "programme_type": "remission",
+      "scam_types": [
+        "crypto-investment"
+      ],
+      "payment_methods": [
+        "crypto"
+      ],
+      "status": "closed",
+      "filing_deadline": "2022-05-01",
+      "deadline_note": "The administrator's January 2022 notice set the petition deadline at 1 May 2022. The DOJ still lists the matter as active.",
+      "amount_available": null,
+      "amount_returned": null,
+      "currency": "USD",
+      "who_qualifies": "People who bought or acquired Centra Tech (CTR) tokens. Case: United States v. Sohrab Sharma, et al., No. 1:18-CR-00340 (S.D.N.Y.).",
+      "documents_needed": [
+        "Not published"
+      ],
+      "non_us_victims_eligible": "not-published",
+      "administrator_name": "EPIQ",
+      "official_site": "centratechremission.com",
+      "official_phone": null,
+      "named_on_gov_url": "https://www.justice.gov/criminal/criminal-mnf/remission",
+      "source_urls": [
+        "https://www.justice.gov/criminal/criminal-mnf/remission"
+      ],
+      "first_listed": "2026-12-08",
+      "last_checked": "2026-12-08",
+      "checked_by": "LPP"
+    },
+    {
+      "id": "western-union-phase-2",
+      "case_name": "Western Union (Phase 2)",
+      "agency": "DOJ",
+      "programme_type": "remission",
+      "scam_types": [
+        "other"
+      ],
+      "payment_methods": [
+        "money-transfer"
+      ],
+      "status": "closed",
+      "filing_deadline": null,
+      "deadline_note": "The DOJ describes Phase 3 as the third and final phase, so new petitions go to Phase 3.",
+      "amount_available": null,
+      "amount_returned": null,
+      "currency": "USD",
+      "who_qualifies": "People tricked into sending money to scammers through Western Union. New claims are handled in Phase 3.",
+      "documents_needed": [
+        "Not published"
+      ],
+      "non_us_victims_eligible": "not-published",
+      "administrator_name": "Verita Global LLC (formerly Gilardi & Co. LLC)",
+      "official_site": "westernunionremissionphase2.com",
+      "official_phone": "855-786-1048",
+      "named_on_gov_url": "https://www.justice.gov/criminal/criminal-mnf/remission",
+      "source_urls": [
+        "https://www.justice.gov/criminal/criminal-mnf/remission"
+      ],
+      "first_listed": "2026-12-08",
+      "last_checked": "2026-12-08",
+      "checked_by": "LPP"
+    },
+    {
+      "id": "evolution-market-group",
+      "case_name": "Evolution Market Group",
+      "agency": "DOJ",
+      "programme_type": "remission",
+      "scam_types": [
+        "other"
+      ],
+      "payment_methods": [
+        "other"
+      ],
+      "status": "completed",
+      "filing_deadline": null,
+      "deadline_note": "The administrator's site says the remission process is complete and no further petitions or reconsideration requests can be accepted.",
+      "amount_available": "About $40 million in bank funds and $138 million in gold and silver forfeited (administrator's site)",
+      "amount_returned": null,
+      "currency": "USD",
+      "who_qualifies": "Victims of the Evolution Market Group fraud. The process is complete.",
+      "documents_needed": [],
+      "non_us_victims_eligible": "not-published",
+      "administrator_name": "Analytics, LLC",
+      "official_site": "emg-ffxremission.com",
+      "official_phone": null,
+      "named_on_gov_url": "https://www.justice.gov/criminal/criminal-mnf/remission",
+      "source_urls": [
+        "https://www.justice.gov/criminal/criminal-mnf/remission",
+        "https://emg-ffxremission.com/"
+      ],
+      "first_listed": "2026-12-08",
+      "last_checked": "2026-12-08",
+      "checked_by": "LPP"
+    }
+  ]
+}

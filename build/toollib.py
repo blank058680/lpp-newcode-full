@@ -1,0 +1,60 @@
+"""Shared page shell for the free tools.
+
+Trust rule from the briefs: no sales elements on tool pages. No consultation
+buttons, no chat widget, no newsletter. One footer credit to Level Plain Pro.
+All links are internal to levelplainpro.com; official sources are cited as text.
+"""
+import html, json, os
+
+BASE = "https://levelplainpro.com/"
+CSS_VERSION = "20261208t"
+TOOLS = [
+    ("/claims/", "Compensation tracker"),
+    ("/scam-tax-deduction.html", "Scam tax deduction checker"),
+    ("/fraud-losses-by-state/", "Fraud losses by state"),
+    ("/crypto-seizures.html", "Crypto seizure tracker"),
+]
+
+esc = lambda s: html.escape(str(s), quote=True)
+
+
+def page(*, path, title, description, body, schema=(), current=None, scripts=(), extra_head=""):
+    built = lambda href: os.path.exists(href.strip("/") + ("/index.html" if href.endswith("/") else "")) or href == current
+    nav = "".join(
+        f'<a href="{href}"{" aria-current=\"page\"" if href == current else ""}>{esc(label)}</a>'
+        for href, label in TOOLS if built(href))
+    ld = "".join(f'<script type="application/ld+json">\n{json.dumps(s, indent=2, ensure_ascii=False)}\n</script>\n' for s in schema)
+    js = "".join(f'<script src="{s}?v={CSS_VERSION}" defer></script>\n' for s in scripts)
+    return f'''<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>{esc(title)}</title>
+<meta name="description" content="{esc(description)}">
+<link rel="canonical" href="{BASE}{path.lstrip('/')}">
+<link rel="preload" href="/assets/fonts/inter-variable.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="preload" href="/assets/fonts/instrument-serif-regular.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="icon" href="/favicon.ico" sizes="32x32">
+<link rel="apple-touch-icon" href="/apple-touch-icon.png">
+<link rel="stylesheet" href="/styles.css?v={CSS_VERSION}">
+{extra_head}{ld}</head>
+<body>
+<header class="tool-bar">
+  <div class="tool-bar-inner">
+    <a href="/" class="logo" aria-label="Level Plain Pro home">
+      <img class="logo-mark" src="/assets/logo-mark.png" alt="Level Plain Pro logo">
+      <span class="logo-text"><span class="logo-name">Level Plain <em>Pro</em></span></span>
+    </a>
+    <nav class="tool-nav" aria-label="Free tools">{nav}</nav>
+  </div>
+</header>
+<main class="tool-main">
+{body}
+</main>
+<footer class="tool-foot">
+  A free public resource from <a href="/">Level Plain Pro</a>. Independent of every agency and programme listed. Not legal, tax or financial advice.
+</footer>
+{js}</body>
+</html>
+'''
