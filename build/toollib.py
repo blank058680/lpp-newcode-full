@@ -7,7 +7,7 @@ All links are internal to levelplainpro.com; official sources are cited as text.
 import html, json, os
 
 BASE = "https://levelplainpro.com/"
-CSS_VERSION = "20261208v"
+CSS_VERSION = "20261208w"
 TOOLS = [
     ("/claims/", "Compensation tracker"),
     ("/scam-tax-deduction.html", "Scam tax deduction checker"),
@@ -47,10 +47,18 @@ def page(*, path, title, description, body, schema=(), current=None, scripts=(),
       <span class="logo-text"><span class="logo-name">Level Plain <em>Pro</em></span></span>
     </a>
     <nav class="tool-nav" aria-label="Free tools">{nav}</nav>
+    <a href="/contact.html" class="btn btn-primary btn-sm tool-cta">Start your case now <span class="btn-arrow">→</span></a>
   </div>
 </header>
 <main class="tool-main">
 {body}
+<section class="tool-cta-panel">
+  <div>
+    <h2>Need help recovering your money?</h2>
+    <p>Free 30-minute case review. No upfront fees: we charge 10% only once your funds are fully recovered.</p>
+  </div>
+  <a href="/contact.html" class="btn btn-primary">Start your case now <span class="btn-arrow">→</span></a>
+</section>
 </main>
 <footer class="tool-foot">
   A free public resource from <a href="/">Level Plain Pro</a>. Independent of every agency and programme listed. Not legal, tax or financial advice.

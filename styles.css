@@ -1125,3 +1125,10 @@ button.lp-chip { cursor: pointer; }
 @media (max-width: 860px) { .stat-tiles { grid-template-columns: 1fr 1fr; } .map-controls { grid-template-columns: 1fr; } }
 @media (max-width: 480px) { .stat-tiles { grid-template-columns: 1fr; } }
 .tile-map a, .tile-map a text { text-decoration: none; }
+
+/* "Start your case now" on tool pages */
+.tool-cta { flex-shrink: 0; }
+.tool-cta-panel { margin-top: clamp(48px, 7vw, 80px); display: flex; flex-wrap: wrap; align-items: center; justify-content: space-between; gap: 18px; padding: clamp(22px, 3vw, 32px); border-radius: 24px; background: var(--surface); }
+.tool-cta-panel h2 { font-size: clamp(28px, 1.5rem + 1.2vw, 38px); margin: 0 0 6px; }
+.tool-cta-panel p { color: var(--muted); max-width: 52ch; font-size: 15px; }
+@media (max-width: 860px) { .tool-cta { order: 2; } .tool-nav { order: 3; } }
