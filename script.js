@@ -495,6 +495,7 @@
         if (!response.ok) throw new Error("Formspree responded with " + response.status);
         if (successEl) successEl.hidden = false;
         form.hidden = true;
+        if (config.onSuccess) { try { config.onSuccess(); } catch (err) {} }
       }).catch(function (error) {
         if (submitBtn) {
           submitBtn.disabled = false;
@@ -506,10 +507,19 @@
     });
   };
 
+  // Google Ads conversion for a submitted enquiry. Fires only once the conversion
+  // label from Google Ads (Goals > Conversions) is set below; the Google tag itself
+  // is loaded by the inline snippet in each page.
+  var ADS_CONVERSION_LABEL = "";
   bindFormspreeForm({
     formId: "intakeForm",
     successId: "intakeSuccess",
-    errorId: "intakeError"
+    errorId: "intakeError",
+    onSuccess: function () {
+      if (ADS_CONVERSION_LABEL && typeof window.gtag === "function") {
+        window.gtag("event", "conversion", { send_to: "AW-18608999675/" + ADS_CONVERSION_LABEL });
+      }
+    }
   });
 
   bindFormspreeForm({

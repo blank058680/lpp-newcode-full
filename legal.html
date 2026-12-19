@@ -80,6 +80,7 @@
           <h2>Privacy Policy</h2>
           <p>We collect only the information needed to assess and (if engaged) recover your case. That includes the facts of your situation, identity-verification information required by law, and contact details. We do not sell, rent, or share data with marketers.</p>
           <p>Submissions through our intake form are encrypted in transit (TLS 1.3) and at rest (AES-256). Access is restricted to the team members assigned to your case. Logs are retained for legitimate business and regulatory purposes (typically seven years), then permanently deleted.</p>
+          <p>Our website uses the Google tag to measure the performance of our Google Ads. When you arrive from one of our ads, Google may set cookies and collect information about your visit, such as which page you viewed and whether you submitted our enquiry form. We do not send the contents of your enquiry to Google. For visitors in the UK, the European Economic Area and Switzerland, this measurement is switched off by default and we do not currently ask for consent to turn it on. You can manage how Google uses ad-related data through the Ads Settings in your Google account.</p>
           <p>You have the right to access, correct, or request deletion of personal data under UK GDPR and equivalent regimes. Email <a href="mailto:privacy@levelplainpro.com">privacy@levelplainpro.com</a>.</p>
         </section>
 
@@ -190,7 +191,13 @@
       </div>
     </div>
   </footer>
-<script src="script.js?v=20261208h"></script>
+<script src="script.js?v=20261219a"></script>
+
+  <!--Google tag (Google Ads): loads on first interaction or after 10s; consent denied by default in UK/EEA/CH-->
+  <script>
+  (function(){window.dataLayer=window.dataLayer||[];function gtag(){dataLayer.push(arguments);}window.gtag=window.gtag||gtag;gtag("consent","default",{ad_storage:"denied",ad_user_data:"denied",ad_personalization:"denied",analytics_storage:"denied",region:["AT","BE","BG","HR","CY","CZ","DK","EE","FI","FR","DE","GR","HU","IE","IT","LV","LT","LU","MT","NL","PL","PT","RO","SK","SI","ES","SE","IS","LI","NO","GB","CH"]});gtag("js",new Date());gtag("config","AW-18608999675");var done=false;function load(){if(done)return;done=true;var s=document.createElement("script");s.async=true;s.src="https://www.googletagmanager.com/gtag/js?id=AW-18608999675";document.head.appendChild(s);}["scroll","pointerdown","keydown","touchstart"].forEach(function(e){window.addEventListener(e,load,{once:true,passive:true});});setTimeout(load,10000);})();
+  </script>
+  <!--End Google tag-->
 
   <!--Start of Tawk.to Script: loads on first interaction or after 10s, so it does not slow the first paint-->
   <script>
